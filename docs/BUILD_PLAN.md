@@ -54,8 +54,8 @@ Spawn with `tools/herd/wave-ingest.sh A` … `D`. Stop stale workers: `tools/her
 | A | [T10](tasks/T10-ingestion-contracts.md) | Ingestion types, backup v2 contract | T09 | composer-2.5-fast ✅ |
 | B | [T11](tasks/T11-pack-rules.md) | Shared pack rules | T10 | composer-2.5-fast ✅ |
 | B | [T12](tasks/T12-ingest-core.md) | Ingest pipeline and merge | T10, T11 | composer-2.5-fast ✅ |
-| C | [T13](tasks/T13-caption-add.md) | Add from caption (I1) | T12 | composer-2.5-fast |
-| C | [T14](tasks/T14-popup-words.md) | My words + backup v2 | T12 | composer-2.5-fast |
+| C | [T13](tasks/T13-caption-add.md) | Add from caption (I1) | T12 | composer-2.5-fast ✅ |
+| C | [T14](tasks/T14-popup-words.md) | My words + backup v2 | T12 | composer-2.5-fast ✅ |
 | D | [T15](tasks/T15-sightings.md) | Suggestions (I2) | T12, T13 | composer-2.5-fast |
 | D | [T16](tasks/T16-import-contribute.md) | Import + pack patch (I3) | T12, T14 | haiku-medium |
 
