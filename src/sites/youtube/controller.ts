@@ -14,6 +14,12 @@ import {
   recordExposure,
   recordHover,
 } from '../../core/engine/learning';
+import {
+  createDefaultSightingsStorage,
+  recordSightingsFromCues,
+  type SightingsMap,
+  type SightingsStorage,
+} from '../../core/sightings';
 import { activeEntries } from '../../core/storage/merge';
 import type { Store } from '../../core/storage/store';
 import type {
@@ -92,6 +98,7 @@ export interface SprinkleControllerOptions {
   target?: TargetAdapter;
   now?: () => number;
   ingestWordFn?: typeof ingestWord;
+  sightingsStorage?: SightingsStorage;
   installMessageListener?: (
     handler: (request: unknown, sendResponse: (reply: StatusReply) => void) => boolean,
   ) => () => void;
@@ -130,6 +137,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     now = () => Date.now(),
     loadConcepts = defaultConceptsLoader,
     ingestWordFn = ingestWord,
+    sightingsStorage = createDefaultSightingsStorage(),
     installMessageListener = defaultMessageListener,
   } = options;
 
@@ -155,6 +163,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   let lastVideoId: string | null = null;
   let rafId = 0;
   let stopped = false;
+  let sightings: SightingsMap = {};
 
   const vocabSaver = store.createVocabSaver();
   let resolveReady!: () => void;
@@ -189,6 +198,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   async function init(): Promise<void> {
     settings = await store.getSettings();
     vocab = await store.getVocab();
+    sightings = await sightingsStorage.load();
     await reloadPack();
   }
 
@@ -289,6 +299,25 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     cues = nextCues;
     cuesVideoId = videoId;
     hasCuesForCurrent = true;
+
+    if (activePack) {
+      const timestamp = now();
+      const nextSightings = recordSightingsFromCues(
+        nextCues,
+        {
+          source,
+          formIndex,
+          activePack,
+          englishConcepts,
+        },
+        sightings,
+        timestamp,
+      );
+      if (nextSightings !== sightings) {
+        sightings = nextSightings;
+        void sightingsStorage.save(sightings);
+      }
+    }
   }
 
   function detectSeek(timeMs: number): void {
