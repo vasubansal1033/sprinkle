@@ -6,31 +6,18 @@ import {
   loadPacks,
   type LoadedPack,
 } from './load.js';
+import {
+  duplicateEnglishFormErrors,
+  validateConfidenceMatch,
+  validateConceptIdPos,
+  validateEnglishCollision,
+  validateRoman,
+} from '../../src/core/packs/rules.js';
 
 export interface ValidateResult {
   noPacks: boolean;
   errors: string[];
   ok: { packId: string; count: number }[];
-}
-
-function duplicateEnglishForms(concepts: LoadedPack['concepts'], conceptsFile: string): string[] {
-  const formToIds = new Map<string, string[]>();
-  for (const [id, concept] of Object.entries(concepts)) {
-    for (const form of concept.forms) {
-      const list = formToIds.get(form) ?? [];
-      list.push(id);
-      formToIds.set(form, list);
-    }
-  }
-  const errors: string[] = [];
-  for (const [form, ids] of formToIds) {
-    if (ids.length > 1) {
-      errors.push(
-        `${conceptsFile}: english form "${form}" used by concepts ${ids.join(' and ')}`,
-      );
-    }
-  }
-  return errors;
 }
 
 function passingChecks(pack: LoadedPack, conceptId: string): number {
@@ -44,13 +31,17 @@ function validatePackRules(pack: LoadedPack, root: string): string[] {
   const conceptsFile = join(root, 'packs', pack.meta.source, 'concepts.json');
   const entriesPath = join(pack.packDir, 'entries.json');
 
-  errors.push(...duplicateEnglishForms(pack.concepts, conceptsFile));
+  errors.push(...duplicateEnglishFormErrors(pack.concepts, conceptsFile));
 
   for (const conceptId of Object.keys(pack.entries)) {
     if (!pack.concepts[conceptId]) {
       errors.push(
         `${entriesPath}: ${conceptId}: concept not in ${conceptsFile}`,
       );
+    }
+    const posError = validateConceptIdPos(conceptId);
+    if (posError) {
+      errors.push(`${entriesPath}: ${conceptId}: ${posError}`);
     }
   }
 
@@ -62,33 +53,23 @@ function validatePackRules(pack: LoadedPack, root: string): string[] {
       );
       continue;
     }
-    const passes = passingChecks(pack, conceptId);
-    if (entry.confidence === 'verified-2-sources' && passes < 2) {
-      errors.push(
-        `${entriesPath}: ${conceptId}: confidence verified-2-sources requires ≥2 passing checks (has ${passes})`,
-      );
-    } else if (entry.confidence === 'single-source' && passes !== 1) {
-      errors.push(
-        `${entriesPath}: ${conceptId}: confidence single-source requires exactly 1 passing check (has ${passes})`,
-      );
-    } else if (entry.confidence === 'machine' && passes !== 0) {
-      errors.push(
-        `${entriesPath}: ${conceptId}: confidence machine requires 0 passing checks (has ${passes})`,
-      );
+
+    const romanError = validateRoman(entry.roman);
+    if (romanError) {
+      errors.push(`${entriesPath}: ${conceptId}: ${romanError}`);
     }
 
-    const romanKey = entry.roman.replace(/·/g, '');
-    const hitsEnglish = collides(romanKey);
-    if (hitsEnglish) {
-      if (!entry.collidesWithEnglish || !entry.pronHint) {
-        errors.push(
-          `${entriesPath}: ${conceptId}: roman "${entry.roman}" collides with English; set collidesWithEnglish and pronHint`,
-        );
-      }
-    } else if (entry.collidesWithEnglish) {
-      errors.push(
-        `${entriesPath}: ${conceptId}: collidesWithEnglish must not be set when roman is not an English word`,
-      );
+    const confidenceError = validateConfidenceMatch(
+      passingChecks(pack, conceptId),
+      entry.confidence,
+    );
+    if (confidenceError) {
+      errors.push(`${entriesPath}: ${conceptId}: ${confidenceError}`);
+    }
+
+    const collisionError = validateEnglishCollision(entry, collides);
+    if (collisionError) {
+      errors.push(`${entriesPath}: ${conceptId}: ${collisionError}`);
     }
   }
 
