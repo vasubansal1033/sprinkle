@@ -88,7 +88,7 @@ export interface UserEntry {
   sources: string[];
   origin: Exclude<Origin, 'pack'>;
   addedAt: number;
-  context?: { videoId: string; cueText: string };
+  context?: UserEntryContext;
   collidesWithEnglish?: boolean;
   pronHint?: string;
   disabled?: boolean;
@@ -129,8 +129,15 @@ export interface Settings {
   newPerDay: number;
   includeUnverified: boolean;
   pausedVideoIds: string[];
+  /** Granted origin patterns for article text swapping (optional_host_permissions). */
+  textSites: string[];
   onboarded: boolean;
 }
+
+/** Where a captured word came from: YouTube captions or a web article. */
+export type UserEntryContext =
+  | { videoId: string; cueText: string }
+  | { url: string; text: string };
 
 /** Lightweight habit and engagement counters. */
 export interface HabitStats {
@@ -193,13 +200,24 @@ export interface TimedTextMessage {
   body: string;
 }
 
+/** Which UI surface answered a status request. */
+export type Surface = 'video' | 'text';
+
+/** Article page state reported to the popup (web text). */
+export type TextPageStatus = 'active' | 'not-english' | 'no-content' | 'off';
+
 /** Popup -> content script request and reply. */
 export interface StatusRequest {
   type: 'sprinkle:status';
+  surface?: Surface;
 }
 
 export interface StatusReply {
   videoId: string | null;
   captureStatus: CaptureStatus;
   swapsThisVideo: number;
+  surface?: Surface;
+  textStatus?: TextPageStatus;
+  swapsThisPage?: number;
+  wordsOnPage?: number;
 }
