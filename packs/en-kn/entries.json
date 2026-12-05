@@ -1,0 +1,1356 @@
+{
+  "house.n": {
+    "roman": "mane",
+    "native": "ಮನೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MAH-nay"
+  },
+  "door.n": {
+    "roman": "baagilu",
+    "native": "ಬಾಗಿಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "window.n": {
+    "roman": "kitaki",
+    "native": "ಕಿಟಕಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "room.n": {
+    "roman": "kone",
+    "native": "ಕೋಣೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KOH-nay"
+  },
+  "table.n": {
+    "roman": "meju",
+    "native": "ಮೇಜು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "chair.n": {
+    "roman": "kurchi",
+    "native": "ಕುರ್ಚಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "bed.n": {
+    "roman": "haasige",
+    "native": "ಹಾಸಿಗೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "book.n": {
+    "roman": "pustaka",
+    "native": "ಪುಸ್ತಕ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "paper.n": {
+    "roman": "kaagada",
+    "native": "ಕಾಗದ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "bag.n": {
+    "roman": "cheela",
+    "native": "ಚೀಲ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "box.n": {
+    "roman": "pettige",
+    "native": "ಪೆಟ್ಟಿಗೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "plate.n": {
+    "roman": "tatte",
+    "native": "ತಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "bowl.n": {
+    "roman": "battalu",
+    "native": "ಬಟ್ಟಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "spoon.n": {
+    "roman": "chamacha",
+    "native": "ಚಮಚ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "knife.n": {
+    "roman": "chaaku",
+    "native": "ಚಾಕು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "key.n": {
+    "roman": "keeli",
+    "native": "ಕೀಲಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "clock.n": {
+    "roman": "gadiyaara",
+    "native": "ಗಡಿಯಾರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "ball.n": {
+    "roman": "chendu",
+    "native": "ಚೆಂಡು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "lamp.n": {
+    "roman": "deepa",
+    "native": "ದೀಪ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "wall.n": {
+    "roman": "gode",
+    "native": "ಗೋಡೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "floor.n": {
+    "roman": "nela",
+    "native": "ನೆಲ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "blanket.n": {
+    "roman": "kambali",
+    "native": "ಕಂಬಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "pillow.n": {
+    "roman": "dimbu",
+    "native": "ದಿಂಬು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "cloth.n": {
+    "roman": "batte",
+    "native": "ಬಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "mirror.n": {
+    "roman": "kannadi",
+    "native": "ಕನ್ನಡಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "money.n": {
+    "roman": "hana",
+    "native": "ಹಣ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HAH-na"
+  },
+  "head.n": {
+    "roman": "tale",
+    "native": "ತಲೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "TAH-lay"
+  },
+  "face.n": {
+    "roman": "mukha",
+    "native": "ಮುಖ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "eye.n": {
+    "roman": "kannu",
+    "native": "ಕಣ್ಣು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "ear.n": {
+    "roman": "kivi",
+    "native": "ಕಿವಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "nose.n": {
+    "roman": "moogu",
+    "native": "ಮೂಗು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "mouth.n": {
+    "roman": "baayi",
+    "native": "ಬಾಯಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "tooth.n": {
+    "roman": "hallu",
+    "native": "ಹಲ್ಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "hair.n": {
+    "roman": "koodalu",
+    "native": "ಕೂದಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "hand.n": {
+    "roman": "kai",
+    "native": "ಕೈ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KYE"
+  },
+  "finger.n": {
+    "roman": "beralu",
+    "native": "ಬೆರಳು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "leg.n": {
+    "roman": "kaalu",
+    "native": "ಕಾಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "foot.n": {
+    "roman": "paada",
+    "native": "ಪಾದ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "neck.n": {
+    "roman": "kuttige",
+    "native": "ಕುತ್ತಿಗೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "back.n": {
+    "roman": "bennu",
+    "native": "ಬೆನ್ನು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "stomach.n": {
+    "roman": "hotte",
+    "native": "ಹೊಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "blood.n": {
+    "roman": "rakta",
+    "native": "ರಕ್ತ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "heart.n": {
+    "roman": "hrudaya",
+    "native": "ಹೃದಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "shoulder.n": {
+    "roman": "bhuja",
+    "native": "ಭುಜ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "skin.n": {
+    "roman": "charma",
+    "native": "ಚರ್ಮ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "knee.n": {
+    "roman": "monakaalu",
+    "native": "ಮೊಣಕಾಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "mother.n": {
+    "roman": "taayi",
+    "native": "ತಾಯಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "brother.n": {
+    "roman": "anna",
+    "native": "ಅಣ್ಣ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "AN-nah"
+  },
+  "sister.n": {
+    "roman": "akka",
+    "native": "ಅಕ್ಕ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "son.n": {
+    "roman": "maga",
+    "native": "ಮಗ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "daughter.n": {
+    "roman": "magalu",
+    "native": "ಮಗಳು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "child.n": {
+    "roman": "magu",
+    "native": "ಮಗು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "husband.n": {
+    "roman": "ganda",
+    "native": "ಗಂಡ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "wife.n": {
+    "roman": "hendati",
+    "native": "ಹೆಂಡತಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "man.n": {
+    "roman": "gandasu",
+    "native": "ಗಂಡಸು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "woman.n": {
+    "roman": "hengasu",
+    "native": "ಹೆಂಗಸು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "person.n": {
+    "roman": "vyakti",
+    "native": "ವ್ಯಕ್ತಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "friend.n": {
+    "roman": "snehita",
+    "native": "ಸ್ನೇಹಿತ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "doctor.n": {
+    "roman": "vaidya",
+    "native": "ವೈದ್ಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "sun.n": {
+    "roman": "surya",
+    "native": "ಸೂರ್ಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "moon.n": {
+    "roman": "chandra",
+    "native": "ಚಂದ್ರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "star.n": {
+    "roman": "nakshatra",
+    "native": "ನಕ್ಷತ್ರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "sky.n": {
+    "roman": "aakaasha",
+    "native": "ಆಕಾಶ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "cloud.n": {
+    "roman": "moda",
+    "native": "ಮೋಡ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "rain.n": {
+    "roman": "male",
+    "native": "ಮಳೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MAH-lay"
+  },
+  "wind.n": {
+    "roman": "gaali",
+    "native": "ಗಾಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "fire.n": {
+    "roman": "benki",
+    "native": "ಬೆಂಕಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "water.n": {
+    "roman": "neeru",
+    "native": "ನೀರು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "soil.n": {
+    "roman": "mannu",
+    "native": "ಮಣ್ಣು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "sand.n": {
+    "roman": "maralu",
+    "native": "ಮರಳು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "snow.n": {
+    "roman": "hima",
+    "native": "ಹಿಮ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "stone.n": {
+    "roman": "kallu",
+    "native": "ಕಲ್ಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "tree.n": {
+    "roman": "mara",
+    "native": "ಮರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MAH-rah"
+  },
+  "leaf.n": {
+    "roman": "ele",
+    "native": "ಎಲೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "flower.n": {
+    "roman": "hoo",
+    "native": "ಹೂ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HOO"
+  },
+  "fruit.n": {
+    "roman": "hannu",
+    "native": "ಹಣ್ಣು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "river.n": {
+    "roman": "nadi",
+    "native": "ನದಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "mountain.n": {
+    "roman": "betta",
+    "native": "ಬೆಟ್ಟ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "BEH-tah"
+  },
+  "sea.n": {
+    "roman": "samudra",
+    "native": "ಸಮುದ್ರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "forest.n": {
+    "roman": "kaadu",
+    "native": "ಕಾಡು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "dog.n": {
+    "roman": "naayi",
+    "native": "ನಾಯಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "cat.n": {
+    "roman": "bekku",
+    "native": "ಬೆಕ್ಕು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "cow.n": {
+    "roman": "hasu",
+    "native": "ಹಸು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "horse.n": {
+    "roman": "kudure",
+    "native": "ಕುದುರೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "bird.n": {
+    "roman": "hakki",
+    "native": "ಹಕ್ಕಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "fish.n": {
+    "roman": "meenu",
+    "native": "ಮೀನು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "snake.n": {
+    "roman": "haavu",
+    "native": "ಹಾವು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "elephant.n": {
+    "roman": "aane",
+    "native": "ಆನೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "tiger.n": {
+    "roman": "huli",
+    "native": "ಹುಲಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "lion.n": {
+    "roman": "simha",
+    "native": "ಸಿಂಹ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "monkey.n": {
+    "roman": "koti",
+    "native": "ಕೋತಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "goat.n": {
+    "roman": "meke",
+    "native": "ಮೇಕೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "sheep.n": {
+    "roman": "kuri",
+    "native": "ಕುರಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KOO-ree"
+  },
+  "pig.n": {
+    "roman": "handi",
+    "native": "ಹಂದಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "frog.n": {
+    "roman": "kappe",
+    "native": "ಕಪ್ಪೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "ant.n": {
+    "roman": "iruve",
+    "native": "ಇರುವೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "rat.n": {
+    "roman": "ili",
+    "native": "ಇಲಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "donkey.n": {
+    "roman": "katte",
+    "native": "ಕತ್ತೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "deer.n": {
+    "roman": "jinke",
+    "native": "ಜಿಂಕೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "camel.n": {
+    "roman": "onte",
+    "native": "ಒಂಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "tortoise.n": {
+    "roman": "aame",
+    "native": "ಆಮೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "crow.n": {
+    "roman": "kaage",
+    "native": "ಕಾಗೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "parrot.n": {
+    "roman": "gini",
+    "native": "ಗಿಣಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "hen.n": {
+    "roman": "koli",
+    "native": "ಕೋಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "butterfly.n": {
+    "roman": "chitte",
+    "native": "ಚಿಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "worm.n": {
+    "roman": "hulu",
+    "native": "ಹುಳು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "rice.n": {
+    "roman": "akki",
+    "native": "ಅಕ್ಕಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "food.n": {
+    "roman": "aahaara",
+    "native": "ಆಹಾರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "milk.n": {
+    "roman": "haalu",
+    "native": "ಹಾಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "butter.n": {
+    "roman": "benne",
+    "native": "ಬೆಣ್ಣೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "BEN-nay"
+  },
+  "egg.n": {
+    "roman": "motte",
+    "native": "ಮೊಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MOT-tay"
+  },
+  "salt.n": {
+    "roman": "uppu",
+    "native": "ಉಪ್ಪು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "sugar.n": {
+    "roman": "sakkare",
+    "native": "ಸಕ್ಕರೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "mango.n": {
+    "roman": "maavu",
+    "native": "ಮಾವು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "banana.n": {
+    "roman": "baale",
+    "native": "ಬಾಳೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "onion.n": {
+    "roman": "eerulli",
+    "native": "ಈರುಳ್ಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "oil.n": {
+    "roman": "enne",
+    "native": "ಎಣ್ಣೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "school.n": {
+    "roman": "shaale",
+    "native": "ಶಾಲೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "hospital.n": {
+    "roman": "aspatre",
+    "native": "ಆಸ್ಪತ್ರೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "market.n": {
+    "roman": "marukatte",
+    "native": "ಮಾರುಕಟ್ಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "shop.n": {
+    "roman": "angadi",
+    "native": "ಅಂಗಡಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "city.n": {
+    "roman": "nagara",
+    "native": "ನಗರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "village.n": {
+    "roman": "halli",
+    "native": "ಹಳ್ಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "temple.n": {
+    "roman": "devasthaana",
+    "native": "ದೇವಸ್ಥಾನ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "road.n": {
+    "roman": "raste",
+    "native": "ರಸ್ತೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "garden.n": {
+    "roman": "tota",
+    "native": "ತೋಟ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "field.n": {
+    "roman": "hola",
+    "native": "ಹೊಲ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HOH-lah"
+  },
+  "office.n": {
+    "roman": "kacheri",
+    "native": "ಕಚೇರಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KAH-chay-ree"
+  },
+  "country.n": {
+    "roman": "desha",
+    "native": "ದೇಶ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "world.n": {
+    "roman": "prapancha",
+    "native": "ಪ್ರಪಂಚ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "train.n": {
+    "roman": "railu",
+    "native": "ರೈಲು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "work.n": {
+    "roman": "kelasa",
+    "native": "ಕೆಲಸ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "name.n": {
+    "roman": "hesaru",
+    "native": "ಹೆಸರು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "answer.n": {
+    "roman": "uttara",
+    "native": "ಉತ್ತರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "question.n": {
+    "roman": "prashne",
+    "native": "ಪ್ರಶ್ನೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "dream.n": {
+    "roman": "kanasu",
+    "native": "ಕನಸು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "fear.n": {
+    "roman": "bhaya",
+    "native": "ಭಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "time.n": {
+    "roman": "samaya",
+    "native": "ಸಮಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "help.n": {
+    "roman": "sahaaya",
+    "native": "ಸಹಾಯ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "love.n": {
+    "roman": "preeti",
+    "native": "ಪ್ರೀತಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "voice.n": {
+    "roman": "dhvani",
+    "native": "ಧ್ವನಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "day.n": {
+    "roman": "dina",
+    "native": "ದಿನ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "night.n": {
+    "roman": "raatri",
+    "native": "ರಾತ್ರಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "morning.n": {
+    "roman": "belagge",
+    "native": "ಬೆಳಗ್ಗೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "evening.n": {
+    "roman": "sanje",
+    "native": "ಸಂಜೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "week.n": {
+    "roman": "vaara",
+    "native": "ವಾರ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "month.n": {
+    "roman": "tingalu",
+    "native": "ತಿಂಗಳು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "year.n": {
+    "roman": "varsha",
+    "native": "ವರ್ಷ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "hour.n": {
+    "roman": "gante",
+    "native": "ಗಂಟೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "minute.n": {
+    "roman": "nimisha",
+    "native": "ನಿಮಿಷ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "red.adj": {
+    "roman": "kempu",
+    "native": "ಕೆಂಪು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "green.adj": {
+    "roman": "hasiru",
+    "native": "ಹಸಿರು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "blue.adj": {
+    "roman": "neeli",
+    "native": "ನೀಲಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "yellow.adj": {
+    "roman": "haladi",
+    "native": "ಹಳದಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "white.adj": {
+    "roman": "bili",
+    "native": "ಬಿಳಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "BI-lee"
+  },
+  "black.adj": {
+    "roman": "kappu",
+    "native": "ಕಪ್ಪು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "brown.adj": {
+    "roman": "kandu",
+    "native": "ಕಂದು",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "big.adj": {
+    "roman": "dodda",
+    "native": "ದೊಡ್ಡ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "small.adj": {
+    "roman": "sanna",
+    "native": "ಸಣ್ಣ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "long.adj": {
+    "roman": "udda",
+    "native": "ಉದ್ದ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "short.adj": {
+    "roman": "gidda",
+    "native": "ಗಿಡ್ಡ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "new.adj": {
+    "roman": "hosa",
+    "native": "ಹೊಸ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HOH-sah"
+  },
+  "hot.adj": {
+    "roman": "bisi",
+    "native": "ಬಿಸಿ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "tomorrow.adv": {
+    "roman": "naale",
+    "native": "ನಾಳೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  },
+  "yesterday.adv": {
+    "roman": "ninne",
+    "native": "ನಿನ್ನೆ",
+    "confidence": "single-source",
+    "sources": [
+      "alar"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "concept": "pot.n",
+    "roman": "madike",
+    "native": "ಮಡಿಕೆ",
+    "reasons": [
+      "Alar definitions of ಮಡಿಕೆ do not contain \"pot\""
+    ]
+  },
+  {
+    "concept": "bone.n",
+    "roman": "elubu",
+    "native": "ಎಲುಬು",
+    "reasons": [
+      "Alar definitions of ಎಲುಬು do not contain \"bone\""
+    ]
+  },
+  {
+    "concept": "father.n",
+    "roman": "tande",
+    "native": "ತಂದೆ",
+    "reasons": [
+      "Alar definitions of ತಂದೆ do not contain \"father\""
+    ]
+  },
+  {
+    "concept": "grandmother.n",
+    "roman": "ajji",
+    "native": "ಅಜ್ಜಿ",
+    "reasons": [
+      "Alar definitions of ಅಜ್ಜಿ do not contain \"grandmother\""
+    ]
+  },
+  {
+    "concept": "grandfather.n",
+    "roman": "taata",
+    "native": "ತಾತ",
+    "reasons": [
+      "Alar definitions of ತಾತ do not contain \"grandfather\""
+    ]
+  },
+  {
+    "concept": "lake.n",
+    "roman": "kere",
+    "native": "ಕೆರೆ",
+    "reasons": [
+      "Alar definitions of ಕೆರೆ do not contain \"lake\""
+    ]
+  },
+  {
+    "concept": "mosquito.n",
+    "roman": "solle",
+    "native": "ಸೊಳ್ಳೆ",
+    "reasons": [
+      "Alar definitions of ಸೊಳ್ಳೆ do not contain \"mosquito\""
+    ]
+  },
+  {
+    "concept": "rabbit.n",
+    "roman": "mola",
+    "native": "ಮೊಲ",
+    "reasons": [
+      "Alar definitions of ಮೊಲ do not contain \"rabbit\""
+    ]
+  },
+  {
+    "concept": "curd.n",
+    "roman": "mosaru",
+    "native": "ಮೊಸರು",
+    "reasons": [
+      "Alar definitions of ಮೊಸರು do not contain \"curd\""
+    ]
+  },
+  {
+    "concept": "lentil.n",
+    "roman": "bele",
+    "native": "ಬೇಳೆ",
+    "reasons": [
+      "Alar definitions of ಬೇಳೆ do not contain \"lentil\""
+    ]
+  },
+  {
+    "concept": "heavy.adj",
+    "roman": "bhaara",
+    "native": "ಭಾರ",
+    "reasons": [
+      "Alar definitions of ಭಾರ do not contain \"heavy\""
+    ]
+  },
+  {
+    "concept": "old.adj",
+    "roman": "haleya",
+    "native": "ಹಳೆಯ",
+    "reasons": [
+      "Alar definitions of ಹಳೆಯ do not contain \"old\""
+    ]
+  },
+  {
+    "concept": "good.adj",
+    "roman": "olleya",
+    "native": "ಒಳ್ಳೆಯ",
+    "reasons": [
+      "Alar definitions of ಒಳ್ಳೆಯ do not contain \"good\""
+    ]
+  },
+  {
+    "concept": "today.adv",
+    "roman": "indu",
+    "native": "ಇಂದು",
+    "reasons": [
+      "Alar definitions of ಇಂದು do not contain \"today\""
+    ]
+  }
+]

@@ -1,0 +1,1032 @@
+{
+  "house.n": {
+    "forms": [
+      "house"
+    ],
+    "pos": "n"
+  },
+  "door.n": {
+    "forms": [
+      "door"
+    ],
+    "pos": "n"
+  },
+  "window.n": {
+    "forms": [
+      "window"
+    ],
+    "pos": "n"
+  },
+  "room.n": {
+    "forms": [
+      "room"
+    ],
+    "pos": "n"
+  },
+  "table.n": {
+    "forms": [
+      "table"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "chair.n": {
+    "forms": [
+      "chair"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "bed.n": {
+    "forms": [
+      "bed"
+    ],
+    "pos": "n"
+  },
+  "book.n": {
+    "forms": [
+      "book"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "paper.n": {
+    "forms": [
+      "paper"
+    ],
+    "pos": "n"
+  },
+  "bag.n": {
+    "forms": [
+      "bag"
+    ],
+    "pos": "n"
+  },
+  "box.n": {
+    "forms": [
+      "box"
+    ],
+    "pos": "n"
+  },
+  "plate.n": {
+    "forms": [
+      "plate"
+    ],
+    "pos": "n"
+  },
+  "bowl.n": {
+    "forms": [
+      "bowl"
+    ],
+    "pos": "n"
+  },
+  "spoon.n": {
+    "forms": [
+      "spoon"
+    ],
+    "pos": "n"
+  },
+  "knife.n": {
+    "forms": [
+      "knife",
+      "knives"
+    ],
+    "pos": "n"
+  },
+  "key.n": {
+    "forms": [
+      "key"
+    ],
+    "pos": "n"
+  },
+  "clock.n": {
+    "forms": [
+      "clock"
+    ],
+    "pos": "n"
+  },
+  "ball.n": {
+    "forms": [
+      "ball"
+    ],
+    "pos": "n"
+  },
+  "lamp.n": {
+    "forms": [
+      "lamp"
+    ],
+    "pos": "n"
+  },
+  "wall.n": {
+    "forms": [
+      "wall"
+    ],
+    "pos": "n"
+  },
+  "floor.n": {
+    "forms": [
+      "floor"
+    ],
+    "pos": "n"
+  },
+  "blanket.n": {
+    "forms": [
+      "blanket"
+    ],
+    "pos": "n"
+  },
+  "pillow.n": {
+    "forms": [
+      "pillow"
+    ],
+    "pos": "n"
+  },
+  "cloth.n": {
+    "forms": [
+      "cloth"
+    ],
+    "pos": "n"
+  },
+  "mirror.n": {
+    "forms": [
+      "mirror"
+    ],
+    "pos": "n"
+  },
+  "money.n": {
+    "forms": [
+      "money"
+    ],
+    "pos": "n"
+  },
+  "head.n": {
+    "forms": [
+      "head"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "face.n": {
+    "forms": [
+      "face"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "eye.n": {
+    "forms": [
+      "eye"
+    ],
+    "pos": "n"
+  },
+  "ear.n": {
+    "forms": [
+      "ear"
+    ],
+    "pos": "n"
+  },
+  "nose.n": {
+    "forms": [
+      "nose"
+    ],
+    "pos": "n"
+  },
+  "mouth.n": {
+    "forms": [
+      "mouth"
+    ],
+    "pos": "n"
+  },
+  "tooth.n": {
+    "forms": [
+      "tooth",
+      "teeth"
+    ],
+    "pos": "n"
+  },
+  "hair.n": {
+    "forms": [
+      "hair"
+    ],
+    "pos": "n"
+  },
+  "hand.n": {
+    "forms": [
+      "hand"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "finger.n": {
+    "forms": [
+      "finger"
+    ],
+    "pos": "n"
+  },
+  "leg.n": {
+    "forms": [
+      "leg"
+    ],
+    "pos": "n"
+  },
+  "foot.n": {
+    "forms": [
+      "foot",
+      "feet"
+    ],
+    "pos": "n"
+  },
+  "neck.n": {
+    "forms": [
+      "neck"
+    ],
+    "pos": "n"
+  },
+  "back.n": {
+    "forms": [
+      "back"
+    ],
+    "pos": "n"
+  },
+  "stomach.n": {
+    "forms": [
+      "stomach"
+    ],
+    "pos": "n"
+  },
+  "blood.n": {
+    "forms": [
+      "blood"
+    ],
+    "pos": "n"
+  },
+  "heart.n": {
+    "forms": [
+      "heart"
+    ],
+    "pos": "n"
+  },
+  "shoulder.n": {
+    "forms": [
+      "shoulder"
+    ],
+    "pos": "n"
+  },
+  "skin.n": {
+    "forms": [
+      "skin"
+    ],
+    "pos": "n"
+  },
+  "knee.n": {
+    "forms": [
+      "knee"
+    ],
+    "pos": "n"
+  },
+  "mother.n": {
+    "forms": [
+      "mother"
+    ],
+    "pos": "n"
+  },
+  "brother.n": {
+    "forms": [
+      "brother"
+    ],
+    "pos": "n"
+  },
+  "sister.n": {
+    "forms": [
+      "sister"
+    ],
+    "pos": "n"
+  },
+  "son.n": {
+    "forms": [
+      "son"
+    ],
+    "pos": "n"
+  },
+  "daughter.n": {
+    "forms": [
+      "daughter"
+    ],
+    "pos": "n"
+  },
+  "child.n": {
+    "forms": [
+      "child",
+      "children"
+    ],
+    "pos": "n"
+  },
+  "husband.n": {
+    "forms": [
+      "husband"
+    ],
+    "pos": "n"
+  },
+  "wife.n": {
+    "forms": [
+      "wife",
+      "wives"
+    ],
+    "pos": "n"
+  },
+  "man.n": {
+    "forms": [
+      "man",
+      "men"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "woman.n": {
+    "forms": [
+      "woman",
+      "women"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "person.n": {
+    "forms": [
+      "person",
+      "people"
+    ],
+    "pos": "n"
+  },
+  "friend.n": {
+    "forms": [
+      "friend"
+    ],
+    "pos": "n"
+  },
+  "doctor.n": {
+    "forms": [
+      "doctor"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "sun.n": {
+    "forms": [
+      "sun"
+    ],
+    "pos": "n"
+  },
+  "moon.n": {
+    "forms": [
+      "moon"
+    ],
+    "pos": "n"
+  },
+  "star.n": {
+    "forms": [
+      "star"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "sky.n": {
+    "forms": [
+      "sky"
+    ],
+    "pos": "n"
+  },
+  "cloud.n": {
+    "forms": [
+      "cloud"
+    ],
+    "pos": "n"
+  },
+  "rain.n": {
+    "forms": [
+      "rain"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "wind.n": {
+    "forms": [
+      "wind"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "fire.n": {
+    "forms": [
+      "fire"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "water.n": {
+    "forms": [
+      "water"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "soil.n": {
+    "forms": [
+      "soil"
+    ],
+    "pos": "n"
+  },
+  "sand.n": {
+    "forms": [
+      "sand"
+    ],
+    "pos": "n"
+  },
+  "snow.n": {
+    "forms": [
+      "snow"
+    ],
+    "pos": "n"
+  },
+  "stone.n": {
+    "forms": [
+      "stone"
+    ],
+    "pos": "n"
+  },
+  "tree.n": {
+    "forms": [
+      "tree"
+    ],
+    "pos": "n"
+  },
+  "leaf.n": {
+    "forms": [
+      "leaf",
+      "leaves"
+    ],
+    "pos": "n"
+  },
+  "flower.n": {
+    "forms": [
+      "flower"
+    ],
+    "pos": "n"
+  },
+  "fruit.n": {
+    "forms": [
+      "fruit"
+    ],
+    "pos": "n"
+  },
+  "river.n": {
+    "forms": [
+      "river"
+    ],
+    "pos": "n"
+  },
+  "mountain.n": {
+    "forms": [
+      "mountain"
+    ],
+    "pos": "n"
+  },
+  "sea.n": {
+    "forms": [
+      "sea"
+    ],
+    "pos": "n"
+  },
+  "forest.n": {
+    "forms": [
+      "forest"
+    ],
+    "pos": "n"
+  },
+  "dog.n": {
+    "forms": [
+      "dog"
+    ],
+    "pos": "n"
+  },
+  "cat.n": {
+    "forms": [
+      "cat"
+    ],
+    "pos": "n"
+  },
+  "cow.n": {
+    "forms": [
+      "cow"
+    ],
+    "pos": "n"
+  },
+  "horse.n": {
+    "forms": [
+      "horse"
+    ],
+    "pos": "n"
+  },
+  "bird.n": {
+    "forms": [
+      "bird"
+    ],
+    "pos": "n"
+  },
+  "fish.n": {
+    "forms": [
+      "fish"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "snake.n": {
+    "forms": [
+      "snake"
+    ],
+    "pos": "n"
+  },
+  "elephant.n": {
+    "forms": [
+      "elephant"
+    ],
+    "pos": "n"
+  },
+  "tiger.n": {
+    "forms": [
+      "tiger"
+    ],
+    "pos": "n"
+  },
+  "lion.n": {
+    "forms": [
+      "lion"
+    ],
+    "pos": "n"
+  },
+  "monkey.n": {
+    "forms": [
+      "monkey"
+    ],
+    "pos": "n"
+  },
+  "goat.n": {
+    "forms": [
+      "goat"
+    ],
+    "pos": "n"
+  },
+  "sheep.n": {
+    "forms": [
+      "sheep"
+    ],
+    "pos": "n"
+  },
+  "pig.n": {
+    "forms": [
+      "pig"
+    ],
+    "pos": "n"
+  },
+  "frog.n": {
+    "forms": [
+      "frog"
+    ],
+    "pos": "n"
+  },
+  "ant.n": {
+    "forms": [
+      "ant"
+    ],
+    "pos": "n"
+  },
+  "rat.n": {
+    "forms": [
+      "rat"
+    ],
+    "pos": "n"
+  },
+  "donkey.n": {
+    "forms": [
+      "donkey"
+    ],
+    "pos": "n"
+  },
+  "deer.n": {
+    "forms": [
+      "deer"
+    ],
+    "pos": "n"
+  },
+  "camel.n": {
+    "forms": [
+      "camel"
+    ],
+    "pos": "n"
+  },
+  "tortoise.n": {
+    "forms": [
+      "tortoise"
+    ],
+    "pos": "n"
+  },
+  "crow.n": {
+    "forms": [
+      "crow"
+    ],
+    "pos": "n"
+  },
+  "parrot.n": {
+    "forms": [
+      "parrot"
+    ],
+    "pos": "n"
+  },
+  "hen.n": {
+    "forms": [
+      "hen"
+    ],
+    "pos": "n"
+  },
+  "butterfly.n": {
+    "forms": [
+      "butterfly"
+    ],
+    "pos": "n"
+  },
+  "worm.n": {
+    "forms": [
+      "worm"
+    ],
+    "pos": "n"
+  },
+  "rice.n": {
+    "forms": [
+      "rice"
+    ],
+    "pos": "n"
+  },
+  "food.n": {
+    "forms": [
+      "food"
+    ],
+    "pos": "n"
+  },
+  "milk.n": {
+    "forms": [
+      "milk"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "butter.n": {
+    "forms": [
+      "butter"
+    ],
+    "pos": "n"
+  },
+  "egg.n": {
+    "forms": [
+      "egg"
+    ],
+    "pos": "n"
+  },
+  "salt.n": {
+    "forms": [
+      "salt"
+    ],
+    "pos": "n"
+  },
+  "sugar.n": {
+    "forms": [
+      "sugar"
+    ],
+    "pos": "n"
+  },
+  "mango.n": {
+    "forms": [
+      "mango"
+    ],
+    "pos": "n"
+  },
+  "banana.n": {
+    "forms": [
+      "banana"
+    ],
+    "pos": "n"
+  },
+  "onion.n": {
+    "forms": [
+      "onion"
+    ],
+    "pos": "n"
+  },
+  "oil.n": {
+    "forms": [
+      "oil"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "school.n": {
+    "forms": [
+      "school"
+    ],
+    "pos": "n"
+  },
+  "hospital.n": {
+    "forms": [
+      "hospital"
+    ],
+    "pos": "n"
+  },
+  "market.n": {
+    "forms": [
+      "market"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "shop.n": {
+    "forms": [
+      "shop"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "city.n": {
+    "forms": [
+      "city"
+    ],
+    "pos": "n"
+  },
+  "village.n": {
+    "forms": [
+      "village"
+    ],
+    "pos": "n"
+  },
+  "temple.n": {
+    "forms": [
+      "temple"
+    ],
+    "pos": "n"
+  },
+  "road.n": {
+    "forms": [
+      "road"
+    ],
+    "pos": "n"
+  },
+  "garden.n": {
+    "forms": [
+      "garden"
+    ],
+    "pos": "n"
+  },
+  "field.n": {
+    "forms": [
+      "field"
+    ],
+    "pos": "n"
+  },
+  "office.n": {
+    "forms": [
+      "office"
+    ],
+    "pos": "n"
+  },
+  "country.n": {
+    "forms": [
+      "country"
+    ],
+    "pos": "n"
+  },
+  "world.n": {
+    "forms": [
+      "world"
+    ],
+    "pos": "n"
+  },
+  "train.n": {
+    "forms": [
+      "train"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "work.n": {
+    "forms": [
+      "work"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "name.n": {
+    "forms": [
+      "name"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "answer.n": {
+    "forms": [
+      "answer"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "question.n": {
+    "forms": [
+      "question"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "dream.n": {
+    "forms": [
+      "dream"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "fear.n": {
+    "forms": [
+      "fear"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "time.n": {
+    "forms": [
+      "time"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "help.n": {
+    "forms": [
+      "help"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "love.n": {
+    "forms": [
+      "love"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "voice.n": {
+    "forms": [
+      "voice"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "day.n": {
+    "forms": [
+      "day"
+    ],
+    "pos": "n"
+  },
+  "night.n": {
+    "forms": [
+      "night"
+    ],
+    "pos": "n"
+  },
+  "morning.n": {
+    "forms": [
+      "morning"
+    ],
+    "pos": "n"
+  },
+  "evening.n": {
+    "forms": [
+      "evening"
+    ],
+    "pos": "n"
+  },
+  "week.n": {
+    "forms": [
+      "week"
+    ],
+    "pos": "n"
+  },
+  "month.n": {
+    "forms": [
+      "month"
+    ],
+    "pos": "n"
+  },
+  "year.n": {
+    "forms": [
+      "year"
+    ],
+    "pos": "n"
+  },
+  "hour.n": {
+    "forms": [
+      "hour"
+    ],
+    "pos": "n"
+  },
+  "minute.n": {
+    "forms": [
+      "minute"
+    ],
+    "pos": "n",
+    "needsDet": true
+  },
+  "red.adj": {
+    "forms": [
+      "red"
+    ],
+    "pos": "adj"
+  },
+  "green.adj": {
+    "forms": [
+      "green"
+    ],
+    "pos": "adj"
+  },
+  "blue.adj": {
+    "forms": [
+      "blue"
+    ],
+    "pos": "adj"
+  },
+  "yellow.adj": {
+    "forms": [
+      "yellow"
+    ],
+    "pos": "adj"
+  },
+  "white.adj": {
+    "forms": [
+      "white"
+    ],
+    "pos": "adj"
+  },
+  "black.adj": {
+    "forms": [
+      "black"
+    ],
+    "pos": "adj"
+  },
+  "brown.adj": {
+    "forms": [
+      "brown"
+    ],
+    "pos": "adj"
+  },
+  "big.adj": {
+    "forms": [
+      "big"
+    ],
+    "pos": "adj"
+  },
+  "small.adj": {
+    "forms": [
+      "small"
+    ],
+    "pos": "adj"
+  },
+  "long.adj": {
+    "forms": [
+      "long"
+    ],
+    "pos": "adj"
+  },
+  "short.adj": {
+    "forms": [
+      "short"
+    ],
+    "pos": "adj"
+  },
+  "new.adj": {
+    "forms": [
+      "new"
+    ],
+    "pos": "adj"
+  },
+  "hot.adj": {
+    "forms": [
+      "hot"
+    ],
+    "pos": "adj"
+  },
+  "tomorrow.adv": {
+    "forms": [
+      "tomorrow"
+    ],
+    "pos": "adv"
+  },
+  "yesterday.adv": {
+    "forms": [
+      "yesterday"
+    ],
+    "pos": "adv"
+  }
+}

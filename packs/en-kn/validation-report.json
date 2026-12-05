@@ -1,0 +1,1616 @@
+{
+  "generatedAt": "2026-12-05T13:29:15.930Z",
+  "entries": {
+    "house.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"house\""
+        }
+      ]
+    },
+    "door.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"door\""
+        }
+      ]
+    },
+    "window.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"window\""
+        }
+      ]
+    },
+    "room.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"room\""
+        }
+      ]
+    },
+    "table.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"table\""
+        }
+      ]
+    },
+    "chair.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"chair\""
+        }
+      ]
+    },
+    "bed.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"bed\""
+        }
+      ]
+    },
+    "book.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"book\""
+        }
+      ]
+    },
+    "paper.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"paper\""
+        }
+      ]
+    },
+    "bag.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"bag\""
+        }
+      ]
+    },
+    "box.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"box\""
+        }
+      ]
+    },
+    "plate.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"plate\""
+        }
+      ]
+    },
+    "bowl.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"bowl\""
+        }
+      ]
+    },
+    "spoon.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"spoon\""
+        }
+      ]
+    },
+    "knife.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"knife\""
+        }
+      ]
+    },
+    "key.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"key\""
+        }
+      ]
+    },
+    "clock.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"clock\""
+        }
+      ]
+    },
+    "ball.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"ball\""
+        }
+      ]
+    },
+    "lamp.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"lamp\""
+        }
+      ]
+    },
+    "wall.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"wall\""
+        }
+      ]
+    },
+    "floor.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"floor\""
+        }
+      ]
+    },
+    "blanket.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"blanket\""
+        }
+      ]
+    },
+    "pillow.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"pillow\""
+        }
+      ]
+    },
+    "cloth.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"cloth\""
+        }
+      ]
+    },
+    "mirror.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"mirror\""
+        }
+      ]
+    },
+    "pot.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಮಡಿಕೆ do not contain \"pot\""
+        }
+      ]
+    },
+    "money.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"money\""
+        }
+      ]
+    },
+    "head.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"head\""
+        }
+      ]
+    },
+    "face.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"face\""
+        }
+      ]
+    },
+    "eye.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"eye\""
+        }
+      ]
+    },
+    "ear.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"ear\""
+        }
+      ]
+    },
+    "nose.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"nose\""
+        }
+      ]
+    },
+    "mouth.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"mouth\""
+        }
+      ]
+    },
+    "tooth.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"tooth\""
+        }
+      ]
+    },
+    "hair.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hair\""
+        }
+      ]
+    },
+    "hand.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hand\""
+        }
+      ]
+    },
+    "finger.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"finger\""
+        }
+      ]
+    },
+    "leg.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"leg\""
+        }
+      ]
+    },
+    "foot.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"foot\""
+        }
+      ]
+    },
+    "neck.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"neck\""
+        }
+      ]
+    },
+    "back.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"back\""
+        }
+      ]
+    },
+    "stomach.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"stomach\""
+        }
+      ]
+    },
+    "bone.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಎಲುಬು do not contain \"bone\""
+        }
+      ]
+    },
+    "blood.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"blood\""
+        }
+      ]
+    },
+    "heart.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"heart\""
+        }
+      ]
+    },
+    "shoulder.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"shoulder\""
+        }
+      ]
+    },
+    "skin.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"skin\""
+        }
+      ]
+    },
+    "knee.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"knee\""
+        }
+      ]
+    },
+    "mother.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"mother\""
+        }
+      ]
+    },
+    "father.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ತಂದೆ do not contain \"father\""
+        }
+      ]
+    },
+    "brother.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"brother\""
+        }
+      ]
+    },
+    "sister.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sister\""
+        }
+      ]
+    },
+    "son.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"son\""
+        }
+      ]
+    },
+    "daughter.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"daughter\""
+        }
+      ]
+    },
+    "child.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"child\""
+        }
+      ]
+    },
+    "husband.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"husband\""
+        }
+      ]
+    },
+    "wife.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"wife\""
+        }
+      ]
+    },
+    "grandmother.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಅಜ್ಜಿ do not contain \"grandmother\""
+        }
+      ]
+    },
+    "grandfather.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ತಾತ do not contain \"grandfather\""
+        }
+      ]
+    },
+    "man.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"man\""
+        }
+      ]
+    },
+    "woman.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"woman\""
+        }
+      ]
+    },
+    "person.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"person\""
+        }
+      ]
+    },
+    "friend.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"friend\""
+        }
+      ]
+    },
+    "doctor.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"doctor\""
+        }
+      ]
+    },
+    "sun.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sun\""
+        }
+      ]
+    },
+    "moon.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"moon\""
+        }
+      ]
+    },
+    "star.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"star\""
+        }
+      ]
+    },
+    "sky.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sky\""
+        }
+      ]
+    },
+    "cloud.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"cloud\""
+        }
+      ]
+    },
+    "rain.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"rain\""
+        }
+      ]
+    },
+    "wind.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"wind\""
+        }
+      ]
+    },
+    "fire.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"fire\""
+        }
+      ]
+    },
+    "water.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"water\""
+        }
+      ]
+    },
+    "soil.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"soil\""
+        }
+      ]
+    },
+    "sand.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sand\""
+        }
+      ]
+    },
+    "snow.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"snow\""
+        }
+      ]
+    },
+    "stone.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"stone\""
+        }
+      ]
+    },
+    "tree.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"tree\""
+        }
+      ]
+    },
+    "leaf.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"leaf\""
+        }
+      ]
+    },
+    "flower.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"flower\""
+        }
+      ]
+    },
+    "fruit.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"fruit\""
+        }
+      ]
+    },
+    "river.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"river\""
+        }
+      ]
+    },
+    "mountain.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"mountain\""
+        }
+      ]
+    },
+    "sea.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sea\""
+        }
+      ]
+    },
+    "lake.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಕೆರೆ do not contain \"lake\""
+        }
+      ]
+    },
+    "forest.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"forest\""
+        }
+      ]
+    },
+    "dog.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"dog\""
+        }
+      ]
+    },
+    "cat.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"cat\""
+        }
+      ]
+    },
+    "cow.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"cow\""
+        }
+      ]
+    },
+    "horse.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"horse\""
+        }
+      ]
+    },
+    "bird.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"bird\""
+        }
+      ]
+    },
+    "fish.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"fish\""
+        }
+      ]
+    },
+    "snake.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"snake\""
+        }
+      ]
+    },
+    "elephant.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"elephant\""
+        }
+      ]
+    },
+    "tiger.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"tiger\""
+        }
+      ]
+    },
+    "lion.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"lion\""
+        }
+      ]
+    },
+    "monkey.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"monkey\""
+        }
+      ]
+    },
+    "goat.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"goat\""
+        }
+      ]
+    },
+    "sheep.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sheep\""
+        }
+      ]
+    },
+    "pig.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"pig\""
+        }
+      ]
+    },
+    "frog.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"frog\""
+        }
+      ]
+    },
+    "ant.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"ant\""
+        }
+      ]
+    },
+    "mosquito.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಸೊಳ್ಳೆ do not contain \"mosquito\""
+        }
+      ]
+    },
+    "rat.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"rat\""
+        }
+      ]
+    },
+    "donkey.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"donkey\""
+        }
+      ]
+    },
+    "deer.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"deer\""
+        }
+      ]
+    },
+    "rabbit.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಮೊಲ do not contain \"rabbit\""
+        }
+      ]
+    },
+    "camel.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"camel\""
+        }
+      ]
+    },
+    "tortoise.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"tortoise\""
+        }
+      ]
+    },
+    "crow.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"crow\""
+        }
+      ]
+    },
+    "parrot.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"parrot\""
+        }
+      ]
+    },
+    "hen.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hen\""
+        }
+      ]
+    },
+    "butterfly.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"butterfly\""
+        }
+      ]
+    },
+    "worm.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"worm\""
+        }
+      ]
+    },
+    "rice.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"rice\""
+        }
+      ]
+    },
+    "food.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"food\""
+        }
+      ]
+    },
+    "milk.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"milk\""
+        }
+      ]
+    },
+    "curd.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಮೊಸರು do not contain \"curd\""
+        }
+      ]
+    },
+    "butter.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"butter\""
+        }
+      ]
+    },
+    "egg.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"egg\""
+        }
+      ]
+    },
+    "salt.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"salt\""
+        }
+      ]
+    },
+    "sugar.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"sugar\""
+        }
+      ]
+    },
+    "mango.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"mango\""
+        }
+      ]
+    },
+    "banana.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"banana\""
+        }
+      ]
+    },
+    "onion.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"onion\""
+        }
+      ]
+    },
+    "lentil.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಬೇಳೆ do not contain \"lentil\""
+        }
+      ]
+    },
+    "oil.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"oil\""
+        }
+      ]
+    },
+    "school.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"school\""
+        }
+      ]
+    },
+    "hospital.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hospital\""
+        }
+      ]
+    },
+    "market.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"market\""
+        }
+      ]
+    },
+    "shop.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"shop\""
+        }
+      ]
+    },
+    "city.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"city\""
+        }
+      ]
+    },
+    "village.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"village\""
+        }
+      ]
+    },
+    "temple.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"temple\""
+        }
+      ]
+    },
+    "road.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"road\""
+        }
+      ]
+    },
+    "garden.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"garden\""
+        }
+      ]
+    },
+    "field.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"field\""
+        }
+      ]
+    },
+    "office.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"office\""
+        }
+      ]
+    },
+    "country.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"country\""
+        }
+      ]
+    },
+    "world.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"world\""
+        }
+      ]
+    },
+    "train.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"train\""
+        }
+      ]
+    },
+    "work.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"work\""
+        }
+      ]
+    },
+    "name.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"name\""
+        }
+      ]
+    },
+    "answer.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"answer\""
+        }
+      ]
+    },
+    "question.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"question\""
+        }
+      ]
+    },
+    "dream.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"dream\""
+        }
+      ]
+    },
+    "fear.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"fear\""
+        }
+      ]
+    },
+    "time.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"time\""
+        }
+      ]
+    },
+    "help.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"help\""
+        }
+      ]
+    },
+    "love.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"love\""
+        }
+      ]
+    },
+    "voice.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"voice\""
+        }
+      ]
+    },
+    "day.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"day\""
+        }
+      ]
+    },
+    "night.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"night\""
+        }
+      ]
+    },
+    "morning.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"morning\""
+        }
+      ]
+    },
+    "evening.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"evening\""
+        }
+      ]
+    },
+    "week.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"week\""
+        }
+      ]
+    },
+    "month.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"month\""
+        }
+      ]
+    },
+    "year.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"year\""
+        }
+      ]
+    },
+    "hour.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hour\""
+        }
+      ]
+    },
+    "minute.n": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"minute\""
+        }
+      ]
+    },
+    "red.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"red\""
+        }
+      ]
+    },
+    "green.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"green\""
+        }
+      ]
+    },
+    "blue.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"blue\""
+        }
+      ]
+    },
+    "yellow.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"yellow\""
+        }
+      ]
+    },
+    "white.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"white\""
+        }
+      ]
+    },
+    "black.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"black\""
+        }
+      ]
+    },
+    "brown.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"brown\""
+        }
+      ]
+    },
+    "big.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"big\""
+        }
+      ]
+    },
+    "small.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"small\""
+        }
+      ]
+    },
+    "long.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"long\""
+        }
+      ]
+    },
+    "short.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"short\""
+        }
+      ]
+    },
+    "heavy.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಭಾರ do not contain \"heavy\""
+        }
+      ]
+    },
+    "new.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"new\""
+        }
+      ]
+    },
+    "old.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಹಳೆಯ do not contain \"old\""
+        }
+      ]
+    },
+    "hot.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"hot\""
+        }
+      ]
+    },
+    "good.adj": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಒಳ್ಳೆಯ do not contain \"good\""
+        }
+      ]
+    },
+    "today.adv": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": false,
+          "detail": "Alar definitions of ಇಂದು do not contain \"today\""
+        }
+      ]
+    },
+    "tomorrow.adv": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"tomorrow\""
+        }
+      ]
+    },
+    "yesterday.adv": {
+      "checks": [
+        {
+          "name": "alar",
+          "pass": true,
+          "detail": "Alar definition contains \"yesterday\""
+        }
+      ]
+    }
+  }
+}
