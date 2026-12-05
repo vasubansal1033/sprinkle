@@ -1,10 +1,12 @@
-import { CONFIG } from '../config';
+import { CONFIG, USER_ENTRIES_STORAGE_KEY } from '../config';
 import type {
   ConceptId,
   HabitStats,
   PackEntry,
   PackId,
   Settings,
+  UserEntry,
+  UserEntries,
   Vocab,
 } from '../types';
 
@@ -78,6 +80,19 @@ export function createStore(area: StorageArea, onChanged?: StorageListeners) {
 
   async function writeOverlayStore(store: OverlayStore): Promise<void> {
     await area.set({ [STORAGE_KEYS.overlay]: store });
+  }
+
+  async function readUserEntriesStore(): Promise<UserEntries> {
+    const result = await area.get(USER_ENTRIES_STORAGE_KEY);
+    const raw = result[USER_ENTRIES_STORAGE_KEY];
+    if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
+      return raw as UserEntries;
+    }
+    return {};
+  }
+
+  async function writeUserEntriesStore(store: UserEntries): Promise<void> {
+    await area.set({ [USER_ENTRIES_STORAGE_KEY]: store });
   }
 
   async function getSettings(): Promise<Settings> {
@@ -207,6 +222,66 @@ export function createStore(area: StorageArea, onChanged?: StorageListeners) {
     await writeOverlayStore(store);
   }
 
+  async function getUserEntries(
+    packId: PackId,
+  ): Promise<Record<ConceptId, UserEntry>> {
+    const store = await readUserEntriesStore();
+    return { ...(store[packId] ?? {}) };
+  }
+
+  async function setUserEntry(
+    packId: PackId,
+    conceptId: ConceptId,
+    entry: UserEntry,
+  ): Promise<void> {
+    const store = await readUserEntriesStore();
+    const packEntries = { ...(store[packId] ?? {}) };
+    packEntries[conceptId] = entry;
+    store[packId] = packEntries;
+    await writeUserEntriesStore(store);
+  }
+
+  async function removeUserEntry(
+    packId: PackId,
+    conceptId: ConceptId,
+  ): Promise<void> {
+    const store = await readUserEntriesStore();
+    const packEntries = { ...(store[packId] ?? {}) };
+    delete packEntries[conceptId];
+    if (Object.keys(packEntries).length === 0) {
+      delete store[packId];
+    } else {
+      store[packId] = packEntries;
+    }
+    await writeUserEntriesStore(store);
+  }
+
+  function onUserEntriesChanged(
+    cb: (packId: PackId, entries: Record<ConceptId, UserEntry>) => void,
+  ): () => void {
+    const listener: SettingsChangeListener = (changes, areaName) => {
+      if (areaName !== 'local') {
+        return;
+      }
+      const change = changes[USER_ENTRIES_STORAGE_KEY];
+      if (!change) {
+        return;
+      }
+      const next = change.newValue;
+      if (next && typeof next === 'object' && !Array.isArray(next)) {
+        const all = next as UserEntries;
+        for (const [packId, entries] of Object.entries(all)) {
+          cb(packId, entries ?? {});
+        }
+        return;
+      }
+      cb(CONFIG.DEFAULT_SETTINGS.packId, {});
+    };
+
+    settingsListeners.addListener(listener);
+    return () => settingsListeners.removeListener(listener);
+  }
+
   function onSettingsChanged(cb: (settings: Settings) => void): () => void {
     const listener: SettingsChangeListener = (changes, areaName) => {
       if (areaName !== 'local') {
@@ -237,6 +312,10 @@ export function createStore(area: StorageArea, onChanged?: StorageListeners) {
     bumpHabit,
     getOverlay,
     setOverlayEntry,
+    getUserEntries,
+    setUserEntry,
+    removeUserEntry,
+    onUserEntriesChanged,
     onSettingsChanged,
   };
 }

@@ -1,4 +1,4 @@
-import type { Confidence, Concept, PackEntry, Pos } from '../types';
+import type { ConceptId, Confidence, Concept, PackEntry, Pos } from '../types';
 
 const ROMAN_PATTERN = /^[a-z·]+$/;
 const CONCEPT_ID_PATTERN = /^[a-z]+\.(n|adj|adv)(\.[a-z]+)?$/;
@@ -98,6 +98,37 @@ export function validateEnglishCollision(
     }
   } else if (entry.collidesWithEnglish) {
     return 'collidesWithEnglish must not be set when roman is not an English word';
+  }
+  return null;
+}
+
+/** Runtime ingest and popup use this helper. */
+export function validatePos(pos: Pos): string | null {
+  if (!SUPPORTED_POS.includes(pos)) {
+    return `POS "${pos}" is not supported`;
+  }
+  return null;
+}
+
+export type EntryRuleFields = EntryForRules;
+
+/** Alias for ingest pipeline (`isEnglishWord` receives lowercased roman without dots). */
+export function validateCollisionRules(
+  entry: EntryRuleFields,
+  isEnglishWord: (word: string) => boolean,
+): string | null {
+  return validateEnglishCollision(entry, (roman) => isEnglishWord(roman.toLowerCase()));
+}
+
+export function findDuplicateEnglishForm(
+  form: string,
+  conceptId: ConceptId,
+  formToConcept: ReadonlyMap<string, ConceptId>,
+): string | null {
+  const key = form.toLowerCase();
+  const owner = formToConcept.get(key);
+  if (owner !== undefined && owner !== conceptId) {
+    return `english form "${form}" already used by ${owner}`;
   }
   return null;
 }
