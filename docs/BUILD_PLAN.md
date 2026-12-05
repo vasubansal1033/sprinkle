@@ -80,8 +80,8 @@ tools/herd/cleanup-worktrees.sh   # after all merges
 | E | [T17](tasks/T17-web-contracts.md) | Web text types and config | T16 | composer-2.5-fast ✅ |
 | F | [T18](tasks/T18-session-extract.md) | Shared `session.ts` | T17 | composer-2.5-fast ✅ |
 | F | [T19](tasks/T19-web-planner.md) | extract + planner | T17 | composer-2.5-fast ✅ |
-| G | [T20](tasks/T20-web-render.md) | render + tooltip | T19 | composer-2.5-fast |
-| G | [T21](tasks/T21-web-permissions.md) | manifest + popup + background | T17 | composer-2.5-fast |
+| G | [T20](tasks/T20-web-render.md) | render + tooltip | T19 | composer-2.5-fast ✅ |
+| G | [T21](tasks/T21-web-permissions.md) | manifest + popup + background | T17 | composer-2.5-fast ✅ |
 | H | [T22](tasks/T22-web-controller.md) | web controller + entrypoint | T18–T21 | composer-2.5-fast |
 
 T00 and T01 run one after the other in the main checkout (they touch shared files). Waves 1 and 2 use one worktree per task.
