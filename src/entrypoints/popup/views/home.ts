@@ -11,6 +11,7 @@ export interface HomeDeps {
   fetchVideoStatus: () => Promise<StatusReply | 'no-tab'>;
   onTogglePause: (videoId: string, pause: boolean) => Promise<void>;
   onOpenQuiz: () => void;
+  onOpenWords?: () => void;
   onOpenSettings: () => void;
 }
 
@@ -99,6 +100,15 @@ export function renderHome(root: HTMLElement, deps: HomeDeps): void {
   quizBtn.hidden = deps.quizCount === 0;
   quizBtn.addEventListener('click', deps.onOpenQuiz);
   actions.appendChild(quizBtn);
+
+  if (deps.onOpenWords) {
+    const wordsBtn = document.createElement('button');
+    wordsBtn.type = 'button';
+    wordsBtn.className = 'row';
+    wordsBtn.textContent = 'My words';
+    wordsBtn.addEventListener('click', deps.onOpenWords);
+    actions.appendChild(wordsBtn);
+  }
 
   const settingsBtn = document.createElement('button');
   settingsBtn.type = 'button';
