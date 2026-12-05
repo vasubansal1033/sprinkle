@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.wxt/
+.cache/
+src/generated/*
+!src/generated/.gitkeep
+.DS_Store
+*.local
