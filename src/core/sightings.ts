@@ -309,16 +309,28 @@ export function createSightingsStorage(area: StorageArea): SightingsStorage {
   };
 }
 
-function extensionLocal(): StorageArea {
-  const chromeRef = (globalThis as { chrome?: { storage: { local: StorageArea } } }).chrome;
-  if (!chromeRef?.storage?.local) {
-    throw new Error('chrome.storage.local is not available');
-  }
-  return chromeRef.storage.local;
+/** In-memory sightings for unit tests and environments without chrome.storage. */
+export function createMemorySightingsStorage(
+  initial: SightingsMap = {},
+): SightingsStorage {
+  let data = { ...initial };
+  return {
+    async load(): Promise<SightingsMap> {
+      return { ...data };
+    },
+    async save(map: SightingsMap): Promise<void> {
+      data = { ...map };
+    },
+  };
 }
 
 export function createDefaultSightingsStorage(): SightingsStorage {
-  return createSightingsStorage(extensionLocal());
+  const chromeRef = (globalThis as { chrome?: { storage: { local: StorageArea } } })
+    .chrome;
+  if (chromeRef?.storage?.local) {
+    return createSightingsStorage(chromeRef.storage.local);
+  }
+  return createMemorySightingsStorage();
 }
 
 /** Default English adapter for tests that omit a custom source. */

@@ -64,8 +64,8 @@ Or wait only: `tools/herd/lead-coordinate.sh w-t15 w-t16`
 | B | [T12](tasks/T12-ingest-core.md) | Ingest pipeline and merge | T10, T11 | composer-2.5-fast ✅ |
 | C | [T13](tasks/T13-caption-add.md) | Add from caption (I1) | T12 | composer-2.5-fast ✅ |
 | C | [T14](tasks/T14-popup-words.md) | My words + backup v2 | T12 | composer-2.5-fast ✅ |
-| D | [T15](tasks/T15-sightings.md) | Suggestions (I2) | T12, T13 | composer-2.5-fast |
-| D | [T16](tasks/T16-import-contribute.md) | Import + pack patch (I3) | T12, T14 | haiku-medium |
+| D | [T15](tasks/T15-sightings.md) | Suggestions (I2) | T12, T13 | composer-2.5-fast ✅ |
+| D | [T16](tasks/T16-import-contribute.md) | Import + pack patch (I3) | T12, T14 | haiku-medium ✅ |
 
 T00 and T01 run one after the other in the main checkout (they touch shared files). Waves 1 and 2 use one worktree per task.
 
