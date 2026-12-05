@@ -1,0 +1,222 @@
+/**
+ * Candidate English → Kannada pairs for the en-kn word pack.
+ * `check.ts` verifies each one and writes only the survivors into the pack.
+ */
+
+export interface Candidate {
+  /** Concept id, `<lemma>.<pos>`, e.g. "water.n". */
+  concept: string;
+  /** Irregular surface forms besides the lemma, e.g. ["child", "children"]. */
+  forms?: string[];
+  /** Noun often used as a verb in English, so the engine adds a determiner. */
+  needsDet?: boolean;
+  /** Romanised Kannada, informal-v1 rules. */
+  roman: string;
+  /** Standard written Kannada, dictionary form. */
+  native: string;
+  collidesWithEnglish?: boolean;
+  pronHint?: string;
+}
+
+export const CANDIDATES: Candidate[] = [
+  // Home and objects
+  { concept: 'house.n', roman: 'mane', native: 'ಮನೆ', collidesWithEnglish: true, pronHint: 'MAH-nay' },
+  { concept: 'door.n', roman: 'baagilu', native: 'ಬಾಗಿಲು' },
+  { concept: 'window.n', roman: 'kitaki', native: 'ಕಿಟಕಿ' },
+  { concept: 'room.n', roman: 'kone', native: 'ಕೋಣೆ', collidesWithEnglish: true, pronHint: 'KOH-nay' },
+  { concept: 'table.n', roman: 'meju', native: 'ಮೇಜು', needsDet: true },
+  { concept: 'chair.n', roman: 'kurchi', native: 'ಕುರ್ಚಿ', needsDet: true },
+  { concept: 'bed.n', roman: 'haasige', native: 'ಹಾಸಿಗೆ' },
+  { concept: 'book.n', roman: 'pustaka', native: 'ಪುಸ್ತಕ', needsDet: true },
+  { concept: 'paper.n', roman: 'kaagada', native: 'ಕಾಗದ' },
+  { concept: 'bag.n', roman: 'cheela', native: 'ಚೀಲ' },
+  { concept: 'box.n', roman: 'pettige', native: 'ಪೆಟ್ಟಿಗೆ' },
+  { concept: 'plate.n', roman: 'tatte', native: 'ತಟ್ಟೆ' },
+  { concept: 'bowl.n', roman: 'battalu', native: 'ಬಟ್ಟಲು' },
+  { concept: 'spoon.n', roman: 'chamacha', native: 'ಚಮಚ' },
+  { concept: 'knife.n', forms: ['knife', 'knives'], roman: 'chaaku', native: 'ಚಾಕು' },
+  { concept: 'key.n', roman: 'keeli', native: 'ಕೀಲಿ' },
+  { concept: 'clock.n', roman: 'gadiyaara', native: 'ಗಡಿಯಾರ' },
+  { concept: 'ball.n', roman: 'chendu', native: 'ಚೆಂಡು' },
+  { concept: 'lamp.n', roman: 'deepa', native: 'ದೀಪ' },
+  { concept: 'wall.n', roman: 'gode', native: 'ಗೋಡೆ' },
+  { concept: 'floor.n', roman: 'nela', native: 'ನೆಲ' },
+  { concept: 'blanket.n', roman: 'kambali', native: 'ಕಂಬಳಿ' },
+  { concept: 'pillow.n', roman: 'dimbu', native: 'ದಿಂಬು' },
+  { concept: 'cloth.n', roman: 'batte', native: 'ಬಟ್ಟೆ' },
+  { concept: 'mirror.n', roman: 'kannadi', native: 'ಕನ್ನಡಿ' },
+  { concept: 'pot.n', roman: 'madike', native: 'ಮಡಿಕೆ' },
+  { concept: 'money.n', roman: 'hana', native: 'ಹಣ', collidesWithEnglish: true, pronHint: 'HAH-na' },
+
+  // Body
+  { concept: 'head.n', roman: 'tale', native: 'ತಲೆ', needsDet: true, collidesWithEnglish: true, pronHint: 'TAH-lay' },
+  { concept: 'face.n', roman: 'mukha', native: 'ಮುಖ', needsDet: true },
+  { concept: 'eye.n', roman: 'kannu', native: 'ಕಣ್ಣು' },
+  { concept: 'ear.n', roman: 'kivi', native: 'ಕಿವಿ' },
+  { concept: 'nose.n', roman: 'moogu', native: 'ಮೂಗು' },
+  { concept: 'mouth.n', roman: 'baayi', native: 'ಬಾಯಿ' },
+  { concept: 'tooth.n', forms: ['tooth', 'teeth'], roman: 'hallu', native: 'ಹಲ್ಲು' },
+  { concept: 'hair.n', roman: 'koodalu', native: 'ಕೂದಲು' },
+  { concept: 'hand.n', roman: 'kai', native: 'ಕೈ', needsDet: true, collidesWithEnglish: true, pronHint: 'KYE' },
+  { concept: 'finger.n', roman: 'beralu', native: 'ಬೆರಳು' },
+  { concept: 'leg.n', roman: 'kaalu', native: 'ಕಾಲು' },
+  { concept: 'foot.n', forms: ['foot', 'feet'], roman: 'paada', native: 'ಪಾದ' },
+  { concept: 'neck.n', roman: 'kuttige', native: 'ಕುತ್ತಿಗೆ' },
+  { concept: 'back.n', roman: 'bennu', native: 'ಬೆನ್ನು' },
+  { concept: 'stomach.n', roman: 'hotte', native: 'ಹೊಟ್ಟೆ' },
+  { concept: 'bone.n', roman: 'elubu', native: 'ಎಲುಬು' },
+  { concept: 'blood.n', roman: 'rakta', native: 'ರಕ್ತ' },
+  { concept: 'heart.n', roman: 'hrudaya', native: 'ಹೃದಯ' },
+  { concept: 'shoulder.n', roman: 'bhuja', native: 'ಭುಜ' },
+  { concept: 'skin.n', roman: 'charma', native: 'ಚರ್ಮ' },
+  { concept: 'knee.n', roman: 'monakaalu', native: 'ಮೊಣಕಾಲು' },
+
+  // Family and people
+  { concept: 'mother.n', roman: 'taayi', native: 'ತಾಯಿ' },
+  { concept: 'father.n', roman: 'tande', native: 'ತಂದೆ' },
+  { concept: 'brother.n', roman: 'anna', native: 'ಅಣ್ಣ', collidesWithEnglish: true, pronHint: 'AN-nah' },
+  { concept: 'sister.n', roman: 'akka', native: 'ಅಕ್ಕ' },
+  { concept: 'son.n', roman: 'maga', native: 'ಮಗ' },
+  { concept: 'daughter.n', roman: 'magalu', native: 'ಮಗಳು' },
+  { concept: 'child.n', forms: ['child', 'children'], roman: 'magu', native: 'ಮಗು' },
+  { concept: 'husband.n', roman: 'ganda', native: 'ಗಂಡ' },
+  { concept: 'wife.n', forms: ['wife', 'wives'], roman: 'hendati', native: 'ಹೆಂಡತಿ' },
+  { concept: 'grandmother.n', roman: 'ajji', native: 'ಅಜ್ಜಿ' },
+  { concept: 'grandfather.n', roman: 'taata', native: 'ತಾತ', collidesWithEnglish: true, pronHint: 'TAH-tah' },
+  { concept: 'man.n', forms: ['man', 'men'], roman: 'gandasu', native: 'ಗಂಡಸು', needsDet: true },
+  { concept: 'woman.n', forms: ['woman', 'women'], roman: 'hengasu', native: 'ಹೆಂಗಸು', needsDet: true },
+  { concept: 'person.n', forms: ['person', 'people'], roman: 'vyakti', native: 'ವ್ಯಕ್ತಿ' },
+  { concept: 'friend.n', roman: 'snehita', native: 'ಸ್ನೇಹಿತ' },
+  { concept: 'doctor.n', roman: 'vaidya', native: 'ವೈದ್ಯ', needsDet: true },
+
+  // Nature
+  { concept: 'sun.n', roman: 'surya', native: 'ಸೂರ್ಯ' },
+  { concept: 'moon.n', roman: 'chandra', native: 'ಚಂದ್ರ' },
+  { concept: 'star.n', roman: 'nakshatra', native: 'ನಕ್ಷತ್ರ', needsDet: true },
+  { concept: 'sky.n', roman: 'aakaasha', native: 'ಆಕಾಶ' },
+  { concept: 'cloud.n', roman: 'moda', native: 'ಮೋಡ' },
+  { concept: 'rain.n', roman: 'male', native: 'ಮಳೆ', needsDet: true, collidesWithEnglish: true, pronHint: 'MAH-lay' },
+  { concept: 'wind.n', roman: 'gaali', native: 'ಗಾಳಿ', needsDet: true },
+  { concept: 'fire.n', roman: 'benki', native: 'ಬೆಂಕಿ', needsDet: true },
+  { concept: 'water.n', roman: 'neeru', native: 'ನೀರು', needsDet: true },
+  { concept: 'soil.n', roman: 'mannu', native: 'ಮಣ್ಣು' },
+  { concept: 'sand.n', roman: 'maralu', native: 'ಮರಳು' },
+  { concept: 'snow.n', roman: 'hima', native: 'ಹಿಮ' },
+  { concept: 'stone.n', roman: 'kallu', native: 'ಕಲ್ಲು' },
+  { concept: 'tree.n', roman: 'mara', native: 'ಮರ', collidesWithEnglish: true, pronHint: 'MAH-rah' },
+  { concept: 'leaf.n', forms: ['leaf', 'leaves'], roman: 'ele', native: 'ಎಲೆ' },
+  { concept: 'flower.n', roman: 'hoo', native: 'ಹೂ', collidesWithEnglish: true, pronHint: 'HOO' },
+  { concept: 'fruit.n', roman: 'hannu', native: 'ಹಣ್ಣು' },
+  { concept: 'river.n', roman: 'nadi', native: 'ನದಿ' },
+  { concept: 'mountain.n', roman: 'betta', native: 'ಬೆಟ್ಟ', collidesWithEnglish: true, pronHint: 'BEH-tah' },
+  { concept: 'sea.n', roman: 'samudra', native: 'ಸಮುದ್ರ' },
+  { concept: 'lake.n', roman: 'kere', native: 'ಕೆರೆ' },
+  { concept: 'forest.n', roman: 'kaadu', native: 'ಕಾಡು' },
+
+  // Animals
+  { concept: 'dog.n', roman: 'naayi', native: 'ನಾಯಿ' },
+  { concept: 'cat.n', roman: 'bekku', native: 'ಬೆಕ್ಕು' },
+  { concept: 'cow.n', roman: 'hasu', native: 'ಹಸು' },
+  { concept: 'horse.n', roman: 'kudure', native: 'ಕುದುರೆ' },
+  { concept: 'bird.n', roman: 'hakki', native: 'ಹಕ್ಕಿ' },
+  { concept: 'fish.n', roman: 'meenu', native: 'ಮೀನು', needsDet: true },
+  { concept: 'snake.n', roman: 'haavu', native: 'ಹಾವು' },
+  { concept: 'elephant.n', roman: 'aane', native: 'ಆನೆ' },
+  { concept: 'tiger.n', roman: 'huli', native: 'ಹುಲಿ' },
+  { concept: 'lion.n', roman: 'simha', native: 'ಸಿಂಹ' },
+  { concept: 'monkey.n', roman: 'koti', native: 'ಕೋತಿ' },
+  { concept: 'goat.n', roman: 'meke', native: 'ಮೇಕೆ' },
+  { concept: 'sheep.n', roman: 'kuri', native: 'ಕುರಿ', collidesWithEnglish: true, pronHint: 'KOO-ree' },
+  { concept: 'pig.n', roman: 'handi', native: 'ಹಂದಿ' },
+  { concept: 'frog.n', roman: 'kappe', native: 'ಕಪ್ಪೆ' },
+  { concept: 'ant.n', roman: 'iruve', native: 'ಇರುವೆ' },
+  { concept: 'mosquito.n', roman: 'solle', native: 'ಸೊಳ್ಳೆ' },
+  { concept: 'rat.n', roman: 'ili', native: 'ಇಲಿ' },
+  { concept: 'donkey.n', roman: 'katte', native: 'ಕತ್ತೆ' },
+  { concept: 'deer.n', roman: 'jinke', native: 'ಜಿಂಕೆ' },
+  { concept: 'rabbit.n', roman: 'mola', native: 'ಮೊಲ', collidesWithEnglish: true, pronHint: 'MOH-lah' },
+  { concept: 'camel.n', roman: 'onte', native: 'ಒಂಟೆ' },
+  { concept: 'tortoise.n', roman: 'aame', native: 'ಆಮೆ' },
+  { concept: 'crow.n', roman: 'kaage', native: 'ಕಾಗೆ' },
+  { concept: 'parrot.n', roman: 'gini', native: 'ಗಿಣಿ' },
+  { concept: 'hen.n', roman: 'koli', native: 'ಕೋಳಿ' },
+  { concept: 'butterfly.n', roman: 'chitte', native: 'ಚಿಟ್ಟೆ' },
+  { concept: 'worm.n', roman: 'hulu', native: 'ಹುಳು' },
+
+  // Food
+  { concept: 'rice.n', roman: 'akki', native: 'ಅಕ್ಕಿ' },
+  { concept: 'food.n', roman: 'aahaara', native: 'ಆಹಾರ' },
+  { concept: 'milk.n', roman: 'haalu', native: 'ಹಾಲು', needsDet: true },
+  { concept: 'curd.n', roman: 'mosaru', native: 'ಮೊಸರು' },
+  { concept: 'butter.n', roman: 'benne', native: 'ಬೆಣ್ಣೆ', collidesWithEnglish: true, pronHint: 'BEN-nay' },
+  { concept: 'egg.n', roman: 'motte', native: 'ಮೊಟ್ಟೆ', collidesWithEnglish: true, pronHint: 'MOT-tay' },
+  { concept: 'salt.n', roman: 'uppu', native: 'ಉಪ್ಪು' },
+  { concept: 'sugar.n', roman: 'sakkare', native: 'ಸಕ್ಕರೆ' },
+  { concept: 'mango.n', roman: 'maavu', native: 'ಮಾವು' },
+  { concept: 'banana.n', roman: 'baale', native: 'ಬಾಳೆ' },
+  { concept: 'onion.n', roman: 'eerulli', native: 'ಈರುಳ್ಳಿ' },
+  { concept: 'lentil.n', roman: 'bele', native: 'ಬೇಳೆ' },
+  { concept: 'oil.n', roman: 'enne', native: 'ಎಣ್ಣೆ', needsDet: true },
+
+  // Places and society
+  { concept: 'school.n', roman: 'shaale', native: 'ಶಾಲೆ' },
+  { concept: 'hospital.n', roman: 'aspatre', native: 'ಆಸ್ಪತ್ರೆ' },
+  { concept: 'market.n', roman: 'marukatte', native: 'ಮಾರುಕಟ್ಟೆ', needsDet: true },
+  { concept: 'shop.n', roman: 'angadi', native: 'ಅಂಗಡಿ', needsDet: true },
+  { concept: 'city.n', roman: 'nagara', native: 'ನಗರ' },
+  { concept: 'village.n', roman: 'halli', native: 'ಹಳ್ಳಿ' },
+  { concept: 'temple.n', roman: 'devasthaana', native: 'ದೇವಸ್ಥಾನ' },
+  { concept: 'road.n', roman: 'raste', native: 'ರಸ್ತೆ' },
+  { concept: 'garden.n', roman: 'tota', native: 'ತೋಟ' },
+  { concept: 'field.n', roman: 'hola', native: 'ಹೊಲ', collidesWithEnglish: true, pronHint: 'HOH-lah' },
+  { concept: 'office.n', roman: 'kacheri', native: 'ಕಚೇರಿ', collidesWithEnglish: true, pronHint: 'KAH-chay-ree' },
+  { concept: 'country.n', roman: 'desha', native: 'ದೇಶ' },
+  { concept: 'world.n', roman: 'prapancha', native: 'ಪ್ರಪಂಚ' },
+  { concept: 'train.n', roman: 'railu', native: 'ರೈಲು', needsDet: true },
+  { concept: 'work.n', roman: 'kelasa', native: 'ಕೆಲಸ', needsDet: true },
+  { concept: 'name.n', roman: 'hesaru', native: 'ಹೆಸರು', needsDet: true },
+  { concept: 'answer.n', roman: 'uttara', native: 'ಉತ್ತರ', needsDet: true },
+  { concept: 'question.n', roman: 'prashne', native: 'ಪ್ರಶ್ನೆ', needsDet: true },
+  { concept: 'dream.n', roman: 'kanasu', native: 'ಕನಸು', needsDet: true },
+  { concept: 'fear.n', roman: 'bhaya', native: 'ಭಯ', needsDet: true },
+  { concept: 'time.n', roman: 'samaya', native: 'ಸಮಯ', needsDet: true },
+  { concept: 'help.n', roman: 'sahaaya', native: 'ಸಹಾಯ', needsDet: true },
+  { concept: 'love.n', roman: 'preeti', native: 'ಪ್ರೀತಿ', needsDet: true },
+  { concept: 'voice.n', roman: 'dhvani', native: 'ಧ್ವನಿ', needsDet: true },
+
+  // Time units
+  { concept: 'day.n', roman: 'dina', native: 'ದಿನ' },
+  { concept: 'night.n', roman: 'raatri', native: 'ರಾತ್ರಿ' },
+  { concept: 'morning.n', roman: 'belagge', native: 'ಬೆಳಗ್ಗೆ' },
+  { concept: 'evening.n', roman: 'sanje', native: 'ಸಂಜೆ' },
+  { concept: 'week.n', roman: 'vaara', native: 'ವಾರ' },
+  { concept: 'month.n', roman: 'tingalu', native: 'ತಿಂಗಳು' },
+  { concept: 'year.n', roman: 'varsha', native: 'ವರ್ಷ' },
+  { concept: 'hour.n', roman: 'gante', native: 'ಗಂಟೆ' },
+  { concept: 'minute.n', roman: 'nimisha', native: 'ನಿಮಿಷ', needsDet: true },
+
+  // Colours
+  { concept: 'red.adj', roman: 'kempu', native: 'ಕೆಂಪು' },
+  { concept: 'green.adj', roman: 'hasiru', native: 'ಹಸಿರು' },
+  { concept: 'blue.adj', roman: 'neeli', native: 'ನೀಲಿ' },
+  { concept: 'yellow.adj', roman: 'haladi', native: 'ಹಳದಿ' },
+  { concept: 'white.adj', roman: 'bili', native: 'ಬಿಳಿ', collidesWithEnglish: true, pronHint: 'BI-lee' },
+  { concept: 'black.adj', roman: 'kappu', native: 'ಕಪ್ಪು' },
+  { concept: 'brown.adj', roman: 'kandu', native: 'ಕಂದು' },
+
+  // Size and other adjectives
+  { concept: 'big.adj', roman: 'dodda', native: 'ದೊಡ್ಡ' },
+  { concept: 'small.adj', roman: 'sanna', native: 'ಸಣ್ಣ' },
+  { concept: 'long.adj', roman: 'udda', native: 'ಉದ್ದ' },
+  { concept: 'short.adj', roman: 'gidda', native: 'ಗಿಡ್ಡ' },
+  { concept: 'heavy.adj', roman: 'bhaara', native: 'ಭಾರ' },
+  { concept: 'new.adj', roman: 'hosa', native: 'ಹೊಸ', collidesWithEnglish: true, pronHint: 'HOH-sah' },
+  { concept: 'old.adj', roman: 'haleya', native: 'ಹಳೆಯ' },
+  { concept: 'hot.adj', roman: 'bisi', native: 'ಬಿಸಿ' },
+  { concept: 'good.adj', roman: 'olleya', native: 'ಒಳ್ಳೆಯ' },
+
+  // Adverbs
+  { concept: 'today.adv', roman: 'indu', native: 'ಇಂದು' },
+  { concept: 'tomorrow.adv', roman: 'naale', native: 'ನಾಳೆ' },
+  { concept: 'yesterday.adv', roman: 'ninne', native: 'ನಿನ್ನೆ' },
+];

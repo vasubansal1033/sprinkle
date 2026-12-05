@@ -1,0 +1,12 @@
+{
+  "id": "en-kn",
+  "name": "English → Kannada",
+  "source": "en",
+  "target": "kn",
+  "version": "0.1.0",
+  "schemaVersion": 1,
+  "license": "ODbL-1.0",
+  "romanization": "informal-v1",
+  "sourceAdapter": "en",
+  "targetAdapter": "kn"
+}
