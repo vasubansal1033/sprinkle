@@ -34,8 +34,8 @@ Tasks in the same wave run in parallel and own disjoint files. A wave starts onl
 
 | Wave | Task | Title | Depends on | Model | Human gate |
 |---|---|---|---|---|---|
-| 0 | [T00](tasks/T00-scaffold.md) | Scaffold repo, tooling, CI | none | Sonnet | none |
-| 0 | [T01](tasks/T01-contracts.md) | Shared types, config, pack schemas | T00 | Sonnet | none |
+| 0 | [T00](tasks/T00-scaffold.md) | Scaffold repo, tooling, CI | none | Sonnet | none ✅ |
+| 0 | [T01](tasks/T01-contracts.md) | Shared types, config, pack schemas | T00 | Sonnet | none ✅ |
 | 1 | [T02](tasks/T02-caption-spike.md) | YouTube caption capture + parser (Phase 0 spike) | T01 | Sonnet | **load unpacked, play 5 videos** |
 | 1 | [T03](tasks/T03-engine.md) | Engine + English source adapter + Kannada target adapter | T01 | Sonnet | none |
 | 1 | [T04](tasks/T04-pack-tooling.md) | Pack build and validator scripts | T01 | Sonnet | none |
