@@ -1,10 +1,11 @@
-import { knAdapter } from '../../../adapters/target/kn';
+import { getTargetAdapter } from '../../../adapters/target/registry';
 import { gradeQuiz } from '../../../core/engine/learning';
 import type { CompiledPack, Vocab, VocabKey } from '../../../core/types';
 import { appendBrandHeader, mountScreen } from './chrome';
 
 export interface QuizDeps {
   pack: CompiledPack;
+  targetAdapter?: string;
   vocab: Vocab;
   queue: VocabKey[];
   onSaveVocab: (vocab: Vocab) => Promise<void>;
@@ -100,7 +101,8 @@ export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
       return;
     }
 
-    wordEl.textContent = knAdapter.display(entry);
+    const target = getTargetAdapter(deps.targetAdapter ?? deps.pack.meta.targetAdapter);
+    wordEl.textContent = target.display(entry);
     englishEl.textContent = entry.english;
   }
 

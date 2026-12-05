@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:29:15.930Z",
+  "generatedAt": "2026-12-05T14:02:31.084Z",
   "entries": {
     "house.n": {
       "checks": [
@@ -1611,6 +1611,183 @@
           "detail": "Alar definition contains \"yesterday\""
         }
       ]
+    },
+    "life.n": {
+      "checks": []
+    },
+    "people.n": {
+      "checks": []
+    },
+    "music.n": {
+      "checks": []
+    },
+    "movie.n": {
+      "checks": []
+    },
+    "phone.n": {
+      "checks": []
+    },
+    "computer.n": {
+      "checks": []
+    },
+    "language.n": {
+      "checks": []
+    },
+    "word.n": {
+      "checks": []
+    },
+    "story.n": {
+      "checks": []
+    },
+    "game.n": {
+      "checks": []
+    },
+    "idea.n": {
+      "checks": []
+    },
+    "problem.n": {
+      "checks": []
+    },
+    "reason.n": {
+      "checks": []
+    },
+    "place.n": {
+      "checks": []
+    },
+    "home.n": {
+      "checks": []
+    },
+    "beautiful.adj": {
+      "checks": []
+    },
+    "happy.adj": {
+      "checks": []
+    },
+    "sad.adj": {
+      "checks": []
+    },
+    "fast.adj": {
+      "checks": []
+    },
+    "slow.adj": {
+      "checks": []
+    },
+    "easy.adj": {
+      "checks": []
+    },
+    "hard.adj": {
+      "checks": []
+    },
+    "coffee.n": {
+      "checks": []
+    },
+    "tea.n": {
+      "checks": []
+    },
+    "bread.n": {
+      "checks": []
+    },
+    "meat.n": {
+      "checks": []
+    },
+    "breakfast.n": {
+      "checks": []
+    },
+    "lunch.n": {
+      "checks": []
+    },
+    "dinner.n": {
+      "checks": []
+    },
+    "restaurant.n": {
+      "checks": []
+    },
+    "hotel.n": {
+      "checks": []
+    },
+    "bridge.n": {
+      "checks": []
+    },
+    "boat.n": {
+      "checks": []
+    },
+    "plane.n": {
+      "checks": []
+    },
+    "airport.n": {
+      "checks": []
+    },
+    "weather.n": {
+      "checks": []
+    },
+    "storm.n": {
+      "checks": []
+    },
+    "season.n": {
+      "checks": []
+    },
+    "spring.n": {
+      "checks": []
+    },
+    "summer.n": {
+      "checks": []
+    },
+    "winter.n": {
+      "checks": []
+    },
+    "autumn.n": {
+      "checks": []
+    },
+    "gold.n": {
+      "checks": []
+    },
+    "silver.n": {
+      "checks": []
+    },
+    "wood.n": {
+      "checks": []
+    },
+    "glass.n": {
+      "checks": []
+    },
+    "letter.n": {
+      "checks": []
+    },
+    "picture.n": {
+      "checks": []
+    },
+    "camera.n": {
+      "checks": []
+    },
+    "medicine.n": {
+      "checks": []
+    },
+    "health.n": {
+      "checks": []
+    },
+    "pain.n": {
+      "checks": []
+    },
+    "death.n": {
+      "checks": []
+    },
+    "birth.n": {
+      "checks": []
+    },
+    "church.n": {
+      "checks": []
+    },
+    "north.n": {
+      "checks": []
+    },
+    "south.n": {
+      "checks": []
+    },
+    "east.n": {
+      "checks": []
+    },
+    "west.n": {
+      "checks": []
     }
   }
 }

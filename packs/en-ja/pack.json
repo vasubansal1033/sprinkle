@@ -1,0 +1,12 @@
+{
+  "id": "en-ja",
+  "name": "English → Japanese",
+  "source": "en",
+  "target": "ja",
+  "version": "0.1.0",
+  "schemaVersion": 1,
+  "license": "ODbL-1.0",
+  "romanization": "romaji",
+  "sourceAdapter": "en",
+  "targetAdapter": "ja"
+}

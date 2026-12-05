@@ -1,5 +1,5 @@
 import { enAdapter } from '../../adapters/source/en';
-import { knAdapter } from '../../adapters/target/kn';
+import { getTargetAdapter } from '../../adapters/target/registry';
 import { CONFIG } from '../../core/config';
 import { chooseSwap, buildFormIndex } from '../../core/engine/select';
 import {
@@ -96,7 +96,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     store,
     loadPack,
     source = enAdapter,
-    target = knAdapter,
+    target: targetOverride,
     now = () => Date.now(),
     installMessageListener = defaultMessageListener,
   } = options;
@@ -232,6 +232,8 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
           vocabSaver.schedule(vocab);
           lastSwapAt = cue.start;
           swapsThisVideo += 1;
+          const target =
+            targetOverride ?? getTargetAdapter(activePack.meta.targetAdapter);
           swap = {
             index: choice.tokenIndex,
             display: target.display(entry),

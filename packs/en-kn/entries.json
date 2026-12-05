@@ -1342,5 +1342,489 @@
     "sources": [
       "alar"
     ]
+  },
+  "life.n": {
+    "roman": "jeeva",
+    "native": "ಜೀವ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "people.n": {
+    "roman": "janaru",
+    "native": "ಜನರು",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "music.n": {
+    "roman": "sangeetha",
+    "native": "ಸಂಗೀತ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "movie.n": {
+    "roman": "cinema",
+    "native": "ಸಿನಿಮಾ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "CHI-nuh-mah"
+  },
+  "phone.n": {
+    "roman": "duravaani",
+    "native": "ದೂರವಾಣಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "computer.n": {
+    "roman": "ganaka",
+    "native": "ಗಣಕ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "language.n": {
+    "roman": "bhaashe",
+    "native": "ಭಾಷೆ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "word.n": {
+    "roman": "pada",
+    "native": "ಪದ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "story.n": {
+    "roman": "kathe",
+    "native": "ಕಥೆ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "game.n": {
+    "roman": "aata",
+    "native": "ಆಟ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "idea.n": {
+    "roman": "vichaara",
+    "native": "ವಿಚಾರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "problem.n": {
+    "roman": "samasya",
+    "native": "ಸಮಸ್ಯೆ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "reason.n": {
+    "roman": "kaarana",
+    "native": "ಕಾರಣ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "place.n": {
+    "roman": "sthala",
+    "native": "ಸ್ಥಳ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "home.n": {
+    "roman": "mana",
+    "native": "ಮನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MANA"
+  },
+  "beautiful.adj": {
+    "roman": "sundara",
+    "native": "ಸುಂದರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "happy.adj": {
+    "roman": "santosha",
+    "native": "ಸಂತೋಷ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "sad.adj": {
+    "roman": "dukha",
+    "native": "ದುಃಖ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "fast.adj": {
+    "roman": "vega",
+    "native": "ವೇಗ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "VEGA"
+  },
+  "slow.adj": {
+    "roman": "nidhana",
+    "native": "ನಿಧಾನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "easy.adj": {
+    "roman": "sahaja",
+    "native": "ಸಹಜ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "hard.adj": {
+    "roman": "kathina",
+    "native": "ಕಠಿಣ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "coffee.n": {
+    "roman": "kaapi",
+    "native": "ಕಾಫಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "tea.n": {
+    "roman": "caha",
+    "native": "ಚಹಾ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "bread.n": {
+    "roman": "rotti",
+    "native": "ರೊಟ್ಟಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "meat.n": {
+    "roman": "mamsa",
+    "native": "ಮಾಂಸ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "breakfast.n": {
+    "roman": "tindi",
+    "native": "ತಿಂಡಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "lunch.n": {
+    "roman": "madhyahna",
+    "native": "ಮಧ್ಯಾಹ್ನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "dinner.n": {
+    "roman": "ratritindi",
+    "native": "ರಾತ್ರಿ ತಿಂಡಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "restaurant.n": {
+    "roman": "aharagruha",
+    "native": "ಆಹಾರಗೃಹ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "hotel.n": {
+    "roman": "hotel",
+    "native": "ಹೋಟೆಲ್",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "ho-TEL"
+  },
+  "bridge.n": {
+    "roman": "setuvey",
+    "native": "ಸೇತುವೆ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "boat.n": {
+    "roman": "doni",
+    "native": "ದೋಣಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "plane.n": {
+    "roman": "vimana",
+    "native": "ವಿಮಾನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "VIMANA"
+  },
+  "airport.n": {
+    "roman": "vimanildana",
+    "native": "ವಿಮಾನ ನಿಲ್ದಾಣ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "weather.n": {
+    "roman": "haavaamaana",
+    "native": "ಹವಾಮಾನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "storm.n": {
+    "roman": "galathe",
+    "native": "ಗಲەتೆ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "season.n": {
+    "roman": "rutu",
+    "native": "ಋತು",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "spring.n": {
+    "roman": "vasanta",
+    "native": "ವಸಂತ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "summer.n": {
+    "roman": "greeshma",
+    "native": "ಗ್ರೀಷ್ಮ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "winter.n": {
+    "roman": "shishira",
+    "native": "ಶಿಶಿರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "autumn.n": {
+    "roman": "sharad",
+    "native": "ಶರದ್",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "gold.n": {
+    "roman": "bangara",
+    "native": "ಬಂಗಾರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "silver.n": {
+    "roman": "vendi",
+    "native": "ವೆಂಡಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "wood.n": {
+    "roman": "marada",
+    "native": "ಮರದ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "glass.n": {
+    "roman": "kannadi",
+    "native": "ಕನ್ನಡಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "letter.n": {
+    "roman": "patra",
+    "native": "ಪತ್ರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "picture.n": {
+    "roman": "citra",
+    "native": "ಚಿತ್ರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "camera.n": {
+    "roman": "camera",
+    "native": "ಕ್ಯಾಮೆರಾ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "CAM-uh-ruh"
+  },
+  "medicine.n": {
+    "roman": "aushadhi",
+    "native": "ಔಷಧಿ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "health.n": {
+    "roman": "aaraogya",
+    "native": "ಆರೋಗ್ಯ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "pain.n": {
+    "roman": "noppi",
+    "native": "ನೋವು",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "death.n": {
+    "roman": "mrutyu",
+    "native": "ಮೃತ್ಯು",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "birth.n": {
+    "roman": "janana",
+    "native": "ಜನನ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "church.n": {
+    "roman": "devaalaya",
+    "native": "ದೇವಾಲಯ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "north.n": {
+    "roman": "uttara",
+    "native": "ಉತ್ತರ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "south.n": {
+    "roman": "dakshina",
+    "native": "ದಕ್ಷಿಣ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "east.n": {
+    "roman": "poorva",
+    "native": "ಪೂರ್ವ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
+  },
+  "west.n": {
+    "roman": "paschima",
+    "native": "ಪಶ್ಚಿಮ",
+    "confidence": "machine",
+    "sources": [
+      "seed:kn-extra"
+    ]
   }
 }

@@ -353,7 +353,7 @@
   "person.n": {
     "forms": [
       "person",
-      "people"
+      "persons"
     ],
     "pos": "n"
   },
@@ -1028,5 +1028,384 @@
       "yesterday"
     ],
     "pos": "adv"
+  },
+  "life.n": {
+    "forms": [
+      "life",
+      "lives"
+    ],
+    "pos": "n"
+  },
+  "people.n": {
+    "forms": [
+      "people"
+    ],
+    "pos": "n"
+  },
+  "music.n": {
+    "forms": [
+      "music"
+    ],
+    "pos": "n"
+  },
+  "movie.n": {
+    "forms": [
+      "movie",
+      "movies"
+    ],
+    "pos": "n"
+  },
+  "phone.n": {
+    "forms": [
+      "phone",
+      "phones"
+    ],
+    "pos": "n"
+  },
+  "computer.n": {
+    "forms": [
+      "computer",
+      "computers"
+    ],
+    "pos": "n"
+  },
+  "language.n": {
+    "forms": [
+      "language",
+      "languages"
+    ],
+    "pos": "n"
+  },
+  "word.n": {
+    "forms": [
+      "word",
+      "words"
+    ],
+    "pos": "n"
+  },
+  "story.n": {
+    "forms": [
+      "story",
+      "stories"
+    ],
+    "pos": "n"
+  },
+  "game.n": {
+    "forms": [
+      "game",
+      "games"
+    ],
+    "pos": "n"
+  },
+  "idea.n": {
+    "forms": [
+      "idea",
+      "ideas"
+    ],
+    "pos": "n"
+  },
+  "problem.n": {
+    "forms": [
+      "problem",
+      "problems"
+    ],
+    "pos": "n"
+  },
+  "reason.n": {
+    "forms": [
+      "reason",
+      "reasons"
+    ],
+    "pos": "n"
+  },
+  "place.n": {
+    "forms": [
+      "place",
+      "places"
+    ],
+    "pos": "n"
+  },
+  "home.n": {
+    "forms": [
+      "home",
+      "homes"
+    ],
+    "pos": "n"
+  },
+  "beautiful.adj": {
+    "forms": [
+      "beautiful"
+    ],
+    "pos": "adj"
+  },
+  "happy.adj": {
+    "forms": [
+      "happy"
+    ],
+    "pos": "adj"
+  },
+  "sad.adj": {
+    "forms": [
+      "sad"
+    ],
+    "pos": "adj"
+  },
+  "fast.adj": {
+    "forms": [
+      "fast"
+    ],
+    "pos": "adj"
+  },
+  "slow.adj": {
+    "forms": [
+      "slow"
+    ],
+    "pos": "adj"
+  },
+  "easy.adj": {
+    "forms": [
+      "easy"
+    ],
+    "pos": "adj"
+  },
+  "hard.adj": {
+    "forms": [
+      "hard"
+    ],
+    "pos": "adj"
+  },
+  "coffee.n": {
+    "forms": [
+      "coffee"
+    ],
+    "pos": "n"
+  },
+  "tea.n": {
+    "forms": [
+      "tea"
+    ],
+    "pos": "n"
+  },
+  "bread.n": {
+    "forms": [
+      "bread"
+    ],
+    "pos": "n"
+  },
+  "meat.n": {
+    "forms": [
+      "meat"
+    ],
+    "pos": "n"
+  },
+  "breakfast.n": {
+    "forms": [
+      "breakfast"
+    ],
+    "pos": "n"
+  },
+  "lunch.n": {
+    "forms": [
+      "lunch"
+    ],
+    "pos": "n"
+  },
+  "dinner.n": {
+    "forms": [
+      "dinner"
+    ],
+    "pos": "n"
+  },
+  "restaurant.n": {
+    "forms": [
+      "restaurant",
+      "restaurants"
+    ],
+    "pos": "n"
+  },
+  "hotel.n": {
+    "forms": [
+      "hotel",
+      "hotels"
+    ],
+    "pos": "n"
+  },
+  "bridge.n": {
+    "forms": [
+      "bridge",
+      "bridges"
+    ],
+    "pos": "n"
+  },
+  "boat.n": {
+    "forms": [
+      "boat",
+      "boats"
+    ],
+    "pos": "n"
+  },
+  "plane.n": {
+    "forms": [
+      "plane",
+      "planes"
+    ],
+    "pos": "n"
+  },
+  "airport.n": {
+    "forms": [
+      "airport",
+      "airports"
+    ],
+    "pos": "n"
+  },
+  "weather.n": {
+    "forms": [
+      "weather"
+    ],
+    "pos": "n"
+  },
+  "storm.n": {
+    "forms": [
+      "storm",
+      "storms"
+    ],
+    "pos": "n"
+  },
+  "season.n": {
+    "forms": [
+      "season",
+      "seasons"
+    ],
+    "pos": "n"
+  },
+  "spring.n": {
+    "forms": [
+      "spring"
+    ],
+    "pos": "n"
+  },
+  "summer.n": {
+    "forms": [
+      "summer"
+    ],
+    "pos": "n"
+  },
+  "winter.n": {
+    "forms": [
+      "winter"
+    ],
+    "pos": "n"
+  },
+  "autumn.n": {
+    "forms": [
+      "autumn"
+    ],
+    "pos": "n"
+  },
+  "gold.n": {
+    "forms": [
+      "gold"
+    ],
+    "pos": "n"
+  },
+  "silver.n": {
+    "forms": [
+      "silver"
+    ],
+    "pos": "n"
+  },
+  "wood.n": {
+    "forms": [
+      "wood"
+    ],
+    "pos": "n"
+  },
+  "glass.n": {
+    "forms": [
+      "glass"
+    ],
+    "pos": "n"
+  },
+  "letter.n": {
+    "forms": [
+      "letter",
+      "letters"
+    ],
+    "pos": "n"
+  },
+  "picture.n": {
+    "forms": [
+      "picture",
+      "pictures"
+    ],
+    "pos": "n"
+  },
+  "camera.n": {
+    "forms": [
+      "camera",
+      "cameras"
+    ],
+    "pos": "n"
+  },
+  "medicine.n": {
+    "forms": [
+      "medicine"
+    ],
+    "pos": "n"
+  },
+  "health.n": {
+    "forms": [
+      "health"
+    ],
+    "pos": "n"
+  },
+  "pain.n": {
+    "forms": [
+      "pain"
+    ],
+    "pos": "n"
+  },
+  "death.n": {
+    "forms": [
+      "death"
+    ],
+    "pos": "n"
+  },
+  "birth.n": {
+    "forms": [
+      "birth"
+    ],
+    "pos": "n"
+  },
+  "church.n": {
+    "forms": [
+      "church",
+      "churches"
+    ],
+    "pos": "n"
+  },
+  "north.n": {
+    "forms": [
+      "north"
+    ],
+    "pos": "n"
+  },
+  "south.n": {
+    "forms": [
+      "south"
+    ],
+    "pos": "n"
+  },
+  "east.n": {
+    "forms": [
+      "east"
+    ],
+    "pos": "n"
+  },
+  "west.n": {
+    "forms": [
+      "west"
+    ],
+    "pos": "n"
   }
 }

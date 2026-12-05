@@ -1,0 +1,870 @@
+{
+  "water.n": {
+    "roman": "mizu",
+    "native": "水",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "time.n": {
+    "roman": "jikan",
+    "native": "時間",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "day.n": {
+    "roman": "hi",
+    "native": "日",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HI"
+  },
+  "night.n": {
+    "roman": "yoru",
+    "native": "夜",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "morning.n": {
+    "roman": "asa",
+    "native": "朝",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "friend.n": {
+    "roman": "tomodachi",
+    "native": "友達",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "world.n": {
+    "roman": "sekai",
+    "native": "世界",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "work.n": {
+    "roman": "shigoto",
+    "native": "仕事",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "money.n": {
+    "roman": "okane",
+    "native": "お金",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "food.n": {
+    "roman": "tabemono",
+    "native": "食べ物",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "house.n": {
+    "roman": "ie",
+    "native": "家",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "hand.n": {
+    "roman": "te",
+    "native": "手",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "TE"
+  },
+  "person.n": {
+    "roman": "hito",
+    "native": "人",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "road.n": {
+    "roman": "michi",
+    "native": "道",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "market.n": {
+    "roman": "ichi",
+    "native": "市",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "shop.n": {
+    "roman": "mise",
+    "native": "店",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MISE"
+  },
+  "big.adj": {
+    "roman": "ookii",
+    "native": "大きい",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "small.adj": {
+    "roman": "chiisai",
+    "native": "小さい",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "child.n": {
+    "roman": "kodomo",
+    "native": "子供",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "woman.n": {
+    "roman": "onna",
+    "native": "女",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "man.n": {
+    "roman": "otoko",
+    "native": "男",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "love.n": {
+    "roman": "ai",
+    "native": "愛",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "AI"
+  },
+  "help.n": {
+    "roman": "tasuke",
+    "native": "助け",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "school.n": {
+    "roman": "gakkou",
+    "native": "学校",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "book.n": {
+    "roman": "hon",
+    "native": "本",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HON"
+  },
+  "city.n": {
+    "roman": "machi",
+    "native": "町",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "MACHI"
+  },
+  "country.n": {
+    "roman": "kuni",
+    "native": "国",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "sun.n": {
+    "roman": "taiyou",
+    "native": "太陽",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "moon.n": {
+    "roman": "tsuki",
+    "native": "月",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "star.n": {
+    "roman": "hoshi",
+    "native": "星",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "fire.n": {
+    "roman": "hi",
+    "native": "火",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "HI"
+  },
+  "wind.n": {
+    "roman": "kaze",
+    "native": "風",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "tree.n": {
+    "roman": "ki",
+    "native": "木",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KI"
+  },
+  "flower.n": {
+    "roman": "hana",
+    "native": "花",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "dog.n": {
+    "roman": "inu",
+    "native": "犬",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "cat.n": {
+    "roman": "neko",
+    "native": "猫",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "fish.n": {
+    "roman": "sakana",
+    "native": "魚",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "bird.n": {
+    "roman": "tori",
+    "native": "鳥",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "TORI"
+  },
+  "red.adj": {
+    "roman": "akai",
+    "native": "赤い",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "black.adj": {
+    "roman": "kuroi",
+    "native": "黒い",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "white.adj": {
+    "roman": "shiroi",
+    "native": "白い",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "year.n": {
+    "roman": "toshi",
+    "native": "年",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "week.n": {
+    "roman": "shuu",
+    "native": "週",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "hour.n": {
+    "roman": "jikan",
+    "native": "時間",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "tomorrow.adv": {
+    "roman": "ashita",
+    "native": "明日",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "yesterday.adv": {
+    "roman": "kinou",
+    "native": "昨日",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-bootstrap"
+    ]
+  },
+  "life.n": {
+    "roman": "jinsei",
+    "native": "人生",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "people.n": {
+    "roman": "hitobito",
+    "native": "人々",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "music.n": {
+    "roman": "ongaku",
+    "native": "音楽",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "movie.n": {
+    "roman": "eiga",
+    "native": "映画",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "phone.n": {
+    "roman": "denwa",
+    "native": "電話",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "computer.n": {
+    "roman": "konpyuuta",
+    "native": "コンピューター",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "language.n": {
+    "roman": "gengo",
+    "native": "言語",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "word.n": {
+    "roman": "kotoba",
+    "native": "言葉",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "story.n": {
+    "roman": "hanashi",
+    "native": "話",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "game.n": {
+    "roman": "geemu",
+    "native": "ゲーム",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "idea.n": {
+    "roman": "kangae",
+    "native": "考え",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "problem.n": {
+    "roman": "mondai",
+    "native": "問題",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "reason.n": {
+    "roman": "riyuu",
+    "native": "理由",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "place.n": {
+    "roman": "basho",
+    "native": "場所",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "BASHO"
+  },
+  "home.n": {
+    "roman": "uchi",
+    "native": "家",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "beautiful.adj": {
+    "roman": "utsukushii",
+    "native": "美しい",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "happy.adj": {
+    "roman": "shiawase",
+    "native": "幸せ",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "sad.adj": {
+    "roman": "kanashii",
+    "native": "悲しい",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "fast.adj": {
+    "roman": "hayai",
+    "native": "速い",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "slow.adj": {
+    "roman": "osoi",
+    "native": "遅い",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "easy.adj": {
+    "roman": "kantan",
+    "native": "簡単",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "hard.adj": {
+    "roman": "muzukashii",
+    "native": "難しい",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "coffee.n": {
+    "roman": "koohii",
+    "native": "コーヒー",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "tea.n": {
+    "roman": "ocha",
+    "native": "お茶",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "bread.n": {
+    "roman": "pan",
+    "native": "パン",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "PAN"
+  },
+  "meat.n": {
+    "roman": "niku",
+    "native": "肉",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "breakfast.n": {
+    "roman": "asagohan",
+    "native": "朝ご飯",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "lunch.n": {
+    "roman": "hirugohan",
+    "native": "昼ご飯",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "dinner.n": {
+    "roman": "bangohan",
+    "native": "晩ご飯",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "restaurant.n": {
+    "roman": "resutoran",
+    "native": "レストラン",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "hotel.n": {
+    "roman": "hoteru",
+    "native": "ホテル",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "bridge.n": {
+    "roman": "hashi",
+    "native": "橋",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "boat.n": {
+    "roman": "fune",
+    "native": "船",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "plane.n": {
+    "roman": "hikouki",
+    "native": "飛行機",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "airport.n": {
+    "roman": "kuukou",
+    "native": "空港",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "weather.n": {
+    "roman": "tenki",
+    "native": "天気",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "storm.n": {
+    "roman": "arashi",
+    "native": "嵐",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "season.n": {
+    "roman": "kisetsu",
+    "native": "季節",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "spring.n": {
+    "roman": "haru",
+    "native": "春",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "summer.n": {
+    "roman": "natsu",
+    "native": "夏",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "winter.n": {
+    "roman": "fuyu",
+    "native": "冬",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "autumn.n": {
+    "roman": "aki",
+    "native": "秋",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "gold.n": {
+    "roman": "kin",
+    "native": "金",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KIN"
+  },
+  "silver.n": {
+    "roman": "gin",
+    "native": "銀",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "GIN"
+  },
+  "wood.n": {
+    "roman": "ki",
+    "native": "木",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ],
+    "collidesWithEnglish": true,
+    "pronHint": "KI"
+  },
+  "glass.n": {
+    "roman": "garasu",
+    "native": "ガラス",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "letter.n": {
+    "roman": "tegami",
+    "native": "手紙",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "picture.n": {
+    "roman": "e",
+    "native": "絵",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "camera.n": {
+    "roman": "kamera",
+    "native": "カメラ",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "medicine.n": {
+    "roman": "kusuri",
+    "native": "薬",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "health.n": {
+    "roman": "kenkou",
+    "native": "健康",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "pain.n": {
+    "roman": "itami",
+    "native": "痛み",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "death.n": {
+    "roman": "shi",
+    "native": "死",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "birth.n": {
+    "roman": "umare",
+    "native": "生まれ",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "church.n": {
+    "roman": "kyoukai",
+    "native": "教会",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "north.n": {
+    "roman": "kita",
+    "native": "北",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "south.n": {
+    "roman": "minami",
+    "native": "南",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "east.n": {
+    "roman": "higashi",
+    "native": "東",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  },
+  "west.n": {
+    "roman": "nishi",
+    "native": "西",
+    "confidence": "machine",
+    "sources": [
+      "seed:ja-extra"
+    ]
+  }
+}

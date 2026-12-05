@@ -56,7 +56,7 @@ Thanks for helping improve Sprinkle. This project is a TypeScript Chrome extensi
 2. Edit `pack.json` and `entries.json`. See [packs/_template/README.md](packs/_template/README.md).
 3. Add or extend concepts in `packs/en/concepts.json` if you need new English lemmas.
 4. Implement `src/adapters/target/<lang>.ts` exporting a `TargetAdapter` (see `src/adapters/target/kn.ts` for Kannada). Set `targetAdapter` in `pack.json` to the same short code (for example `kn`).
-5. Wire the adapter where the UI renders target text (today `src/sites/youtube/controller.ts` and `src/entrypoints/popup/views/quiz.ts` default to `knAdapter`; point them at your adapter or add a small registry when you add a second target language).
+5. Register the adapter in `src/adapters/target/registry.ts` (`targetAdapter` in `pack.json` must match the registry key).
 6. Run `npm run validate:packs` and `npm run build:packs`.
 
 ## Adding a new video site

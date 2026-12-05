@@ -173,6 +173,7 @@ export async function runPopup(
       }
       renderQuiz(root, {
         pack,
+        targetAdapter: pack.meta.targetAdapter,
         vocab,
         queue,
         onSaveVocab: async (next) => {

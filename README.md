@@ -1,6 +1,6 @@
 # Sprinkle
 
-Sprinkle is a Chrome extension that helps you pick up a new language while you watch English YouTube videos. It keeps most of each caption in English and swaps a few words into your target language on screen, so reading stays easy while you see real vocabulary in context.
+Sprinkle is a Chrome extension that helps you pick up a new language while you watch English YouTube videos. Language packs: **English → Kannada** (224 words) and **English → Japanese** (105 words, growing). It keeps most of each caption in English and swaps a few words into your target language on screen, so reading stays easy while you see real vocabulary in context.
 
 **Example:** `Thanks for watching — see you in the next video.` might show as `Thanks for watching — see you in the next **bīdi**.` with a tooltip for the English word when you hover.
 

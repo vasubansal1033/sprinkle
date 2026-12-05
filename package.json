@@ -12,6 +12,7 @@
     "test": "vitest run",
     "typecheck": "wxt prepare && tsc --noEmit",
     "build:packs": "tsx scripts/build-packs.ts",
+    "packs:seed-extra": "tsx scripts/apply-bilingual-seed.ts",
     "validate:packs": "tsx scripts/validate-packs.ts",
     "words:check": "tsx scripts/words/check.ts"
   },
