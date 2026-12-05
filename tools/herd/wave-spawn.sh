@@ -17,18 +17,16 @@ case "$wave" in
     fi
     for t in "${tasks[@]}"; do
       if [[ "$t" == T05 ]]; then
-        "$spawn" T05 claude-haiku-5-5-thinking-medium $T05_NOTE &
+        "$spawn" T05 claude-haiku-5-5-thinking-medium $T05_NOTE
       else
-        "$spawn" "$t" composer-2.5-fast &
+        "$spawn" "$t" composer-2.5-fast
       fi
     done
-    wait
     echo "Wave 1 workers spawned. Lead: herdr agent list; wait each with herdr agent wait w-t02 --timeout 3600000"
     ;;
   2)
-    "$spawn" T07 composer-2.5-fast &
-    "$spawn" T08 composer-2.5-fast &
-    wait
+    "$spawn" T07 composer-2.5-fast
+    "$spawn" T08 composer-2.5-fast
     ;;
   *)
     echo "Unknown wave $wave (use 1 or 2)" >&2
