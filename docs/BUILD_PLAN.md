@@ -41,9 +41,23 @@ Tasks in the same wave run in parallel and own disjoint files. A wave starts onl
 | 1 | [T04](tasks/T04-pack-tooling.md) | Pack build and validator scripts | T01 | Sonnet | none ✅ |
 | 1 | [T05](tasks/T05-word-data.md) | 150 verified en-kn words | T01 | Opus | Alar-only ✅ |
 | 1 | [T06](tasks/T06-storage.md) | Storage layer and pack merge | T01 | Sonnet | none ✅ |
-| 2 | [T07](tasks/T07-youtube-overlay.md) | YouTube site adapter and overlay | T02, T03, T04, T06 | Sonnet | **manual check on 5 videos** |
-| 2 | [T08](tasks/T08-popup.md) | Popup: first run, settings, stats, quiz, export | T03, T06 | Sonnet | none |
-| 3 | [T09](tasks/T09-release.md) | Integration, README, CONTRIBUTING, release zip | all | Sonnet | **final manual check** |
+| 2 | [T07](tasks/T07-youtube-overlay.md) | YouTube site adapter and overlay | T02, T03, T04, T06 | Sonnet | **manual check on 5 videos** ✅ |
+| 2 | [T08](tasks/T08-popup.md) | Popup: first run, settings, stats, quiz, export | T03, T06 | Sonnet | none ✅ |
+| 3 | [T09](tasks/T09-release.md) | Integration, README, CONTRIBUTING, release zip | all | Sonnet | **final manual check** ✅ |
+
+### Ingestion ([INGESTION.md](INGESTION.md))
+
+Spawn with `tools/herd/wave-ingest.sh A` … `D`. Stop stale workers: `tools/herd/stop-worker.sh <name>`.
+
+| Wave | Task | Title | Depends on | Model |
+|---|---|---|---|---|
+| A | [T10](tasks/T10-ingestion-contracts.md) | Ingestion types, backup v2 contract | T09 | composer-2.5-fast |
+| B | [T11](tasks/T11-pack-rules.md) | Shared pack rules | T10 | composer-2.5-fast |
+| B | [T12](tasks/T12-ingest-core.md) | Ingest pipeline and merge | T10, T11 | composer-2.5-fast |
+| C | [T13](tasks/T13-caption-add.md) | Add from caption (I1) | T12 | composer-2.5-fast |
+| C | [T14](tasks/T14-popup-words.md) | My words + backup v2 | T12 | composer-2.5-fast |
+| D | [T15](tasks/T15-sightings.md) | Suggestions (I2) | T12, T13 | composer-2.5-fast |
+| D | [T16](tasks/T16-import-contribute.md) | Import + pack patch (I3) | T12, T14 | haiku-medium |
 
 T00 and T01 run one after the other in the main checkout (they touch shared files). Waves 1 and 2 use one worktree per task.
 

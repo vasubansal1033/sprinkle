@@ -18,25 +18,34 @@ if [[ ! -d "$ROOT/.git" ]]; then
   exit 1
 fi
 
-if git -C "$ROOT" show-ref --verify --quiet "refs/heads/$name"; then
-  if [[ ! -d "$dir" ]]; then
-    git -C "$ROOT" worktree add "$dir" "$name"
-  fi
+if [[ "$task" == T10 ]]; then
+  dir="$ROOT"
+  git -C "$ROOT" checkout main
 else
-  git -C "$ROOT" worktree add "$dir" -b "$name" main
+  if git -C "$ROOT" show-ref --verify --quiet "refs/heads/$name"; then
+    if [[ ! -d "$dir" ]]; then
+      git -C "$ROOT" worktree add "$dir" "$name"
+    fi
+  else
+    git -C "$ROOT" worktree add "$dir" -b "$name" main
+  fi
 fi
 
 if [[ -f "$dir/package-lock.json" ]]; then
   (cd "$dir" && npm ci --silent)
 fi
 
+agent_name="$name"
+if [[ "$task" == T10 ]]; then
+  agent_name="w-t10"
+fi
 pane="$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)"
-herdr agent start "$name" --kind grok --pane "$pane" -- -m "$model"
+herdr agent start "$agent_name" --kind grok --pane "$pane" -- -m "$model"
 
 prompt="Do task $task. Read AGENTS.md and the brief in docs/tasks/ whose name starts with $task. Nothing else unless the brief says so. One atomic commit: <task id>: <what it does>. Do not push. End with the 6-line STATUS report from AGENTS.md only."
 if [[ -n "$extra" ]]; then
   prompt="$prompt $extra"
 fi
-herdr agent prompt "$name" "$prompt"
+herdr agent prompt "$agent_name" "$prompt"
 
-echo "Spawned $name in $dir (pane $pane)"
+echo "Spawned $agent_name in $dir (pane $pane)"
