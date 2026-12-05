@@ -31,9 +31,7 @@
     "confidence": "single-source",
     "sources": [
       "alar"
-    ],
-    "collidesWithEnglish": true,
-    "pronHint": "KOH-nay"
+    ]
   },
   "table.n": {
     "roman": "meju",
@@ -209,9 +207,7 @@
     "confidence": "single-source",
     "sources": [
       "alar"
-    ],
-    "collidesWithEnglish": true,
-    "pronHint": "HAH-na"
+    ]
   },
   "head.n": {
     "roman": "tale",
@@ -1039,9 +1035,7 @@
     "confidence": "single-source",
     "sources": [
       "alar"
-    ],
-    "collidesWithEnglish": true,
-    "pronHint": "HOH-lah"
+    ]
   },
   "office.n": {
     "roman": "kacheri",
@@ -1267,9 +1261,7 @@
     "confidence": "single-source",
     "sources": [
       "alar"
-    ],
-    "collidesWithEnglish": true,
-    "pronHint": "BI-lee"
+    ]
   },
   "black.adj": {
     "roman": "kappu",
@@ -1325,9 +1317,7 @@
     "confidence": "single-source",
     "sources": [
       "alar"
-    ],
-    "collidesWithEnglish": true,
-    "pronHint": "HOH-sah"
+    ]
   },
   "hot.adj": {
     "roman": "bisi",
