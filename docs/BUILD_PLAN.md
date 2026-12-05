@@ -49,6 +49,14 @@ Tasks in the same wave run in parallel and own disjoint files. A wave starts onl
 
 Spawn with `tools/herd/wave-ingest.sh A` … `D`. Stop stale workers: `tools/herd/stop-worker.sh <name>`.
 
+**Lead coordinates workers** (run in this Herdr pane; you get one summary when finished):
+
+```bash
+tools/herd/lead-finish-wave.sh D   # wait STATUS → merge → test → stop panes
+```
+
+Or wait only: `tools/herd/lead-coordinate.sh w-t15 w-t16`
+
 | Wave | Task | Title | Depends on | Model |
 |---|---|---|---|---|
 | A | [T10](tasks/T10-ingestion-contracts.md) | Ingestion types, backup v2 contract | T09 | composer-2.5-fast ✅ |
