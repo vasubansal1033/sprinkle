@@ -36,9 +36,15 @@ if [[ -f "$dir/package-lock.json" ]]; then
 fi
 
 agent_name="$name"
-if [[ "$task" == T10 ]]; then
-  agent_name="w-t10"
-fi
+case "$task" in
+  T10) agent_name="w-t10" ;;
+  T11) agent_name="w-t11" ;;
+  T12) agent_name="w-t12" ;;
+  T13) agent_name="w-t13" ;;
+  T14) agent_name="w-t14" ;;
+  T15) agent_name="w-t15" ;;
+  T16) agent_name="w-t16" ;;
+esac
 pane="$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)"
 herdr agent start "$agent_name" --kind grok --pane "$pane" -- -m "$model"
 
