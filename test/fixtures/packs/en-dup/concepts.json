@@ -1,0 +1,10 @@
+{
+  "water.n": {
+    "forms": ["water"],
+    "pos": "n"
+  },
+  "lake.n": {
+    "forms": ["water"],
+    "pos": "n"
+  }
+}

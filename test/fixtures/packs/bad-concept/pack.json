@@ -1,0 +1,12 @@
+{
+  "id": "bad-concept",
+  "name": "Bad concept",
+  "source": "en",
+  "target": "xx",
+  "version": "0",
+  "schemaVersion": 1,
+  "license": "test",
+  "romanization": "test",
+  "sourceAdapter": "english",
+  "targetAdapter": "example"
+}

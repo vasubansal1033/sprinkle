@@ -1,0 +1,8 @@
+{
+  "bank.n.river": {
+    "roman": "male",
+    "native": "x",
+    "confidence": "machine",
+    "sources": ["https://example.com/a"]
+  }
+}

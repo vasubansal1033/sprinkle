@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2025-01-01T00:00:00.000Z",
+  "entries": {
+    "water.n": {
+      "checks": [
+        { "name": "google", "pass": false, "detail": "no match" }
+      ]
+    },
+    "bank.n.river": {
+      "checks": [
+        { "name": "source-a", "pass": true }
+      ]
+    }
+  }
+}
