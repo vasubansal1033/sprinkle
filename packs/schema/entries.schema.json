@@ -13,7 +13,7 @@
       },
       "native": { "type": "string" },
       "confidence": {
-        "enum": ["verified-2-sources", "single-source", "machine"]
+        "enum": ["verified-2-sources", "single-source", "machine", "user"]
       },
       "sources": {
         "type": "array",

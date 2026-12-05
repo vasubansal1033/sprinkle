@@ -1,6 +1,13 @@
 import type { Settings } from './types';
 
+/**
+ * chrome.storage.local key for {@link UserEntries} (`Record<PackId, Record<ConceptId, UserEntry>>`).
+ */
+export const USER_ENTRIES_STORAGE_KEY = 'userEntries' as const;
+
 export const CONFIG = {
+  /** Learner-added words are exempt from {@link Settings.newPerDay}; the controller checks this. */
+  USER_WORDS_BYPASS_NEW_PER_DAY: true,
   LEVEL_GAP_MS: { light: 20000, medium: 8000, heavy: 0 },
   MAX_SWAPS_PER_LINE: 1,
   SPACING_MS: 120000,

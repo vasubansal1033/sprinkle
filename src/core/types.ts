@@ -6,8 +6,10 @@ export type PackId = string;
 export type VocabKey = `${PackId}:${ConceptId}`;
 /** Part of speech for a concept. */
 export type Pos = 'n' | 'adj' | 'adv';
+/** Where a vocabulary row came from. */
+export type Origin = 'pack' | 'user' | 'import';
 /** How trustworthy a translation entry is. */
-export type Confidence = 'verified-2-sources' | 'single-source' | 'machine';
+export type Confidence = 'verified-2-sources' | 'single-source' | 'machine' | 'user';
 /** How often Sprinkle swaps words in captions. */
 export type Level = 'light' | 'medium' | 'heavy';
 /** Progress state for a word in the user's vocabulary. */
@@ -72,6 +74,52 @@ export interface VocabEntry {
 
 /** All vocabulary entries keyed by pack and concept. */
 export type Vocab = Record<VocabKey, VocabEntry>;
+
+/** Learner-added or imported translation, merged on top of the base pack. */
+export interface UserEntry {
+  concept: ConceptId;
+  english: string;
+  forms: string[];
+  pos: Pos;
+  needsDet: boolean;
+  roman: string;
+  native?: string;
+  confidence: Confidence;
+  sources: string[];
+  origin: Exclude<Origin, 'pack'>;
+  addedAt: number;
+  context?: { videoId: string; cueText: string };
+  collidesWithEnglish?: boolean;
+  pronHint?: string;
+  disabled?: boolean;
+}
+
+/** User vocabulary keyed by pack, then concept. Stored under CONFIG.USER_ENTRIES_KEY. */
+export type UserEntries = Record<PackId, Record<ConceptId, UserEntry>>;
+
+/** Shared fields in sprinkle-backup export files (v1 and v2). */
+export interface BackupPayloadBase {
+  format: 'sprinkle-backup';
+  exportedAt: string;
+  settings: Settings;
+  vocab: Vocab;
+  habit: HabitStats;
+  overlay: Record<PackId, Record<ConceptId, Partial<PackEntry>>>;
+}
+
+/** Backup file shape before user vocabulary ingestion (import still accepted). */
+export interface BackupPayloadV1 extends BackupPayloadBase {
+  version: 1;
+}
+
+/** Backup file shape including learner-added words (export/import in T14). */
+export interface BackupPayloadV2 extends BackupPayloadBase {
+  version: 2;
+  userEntries: UserEntries;
+}
+
+/** Discriminated union for backup import validation. */
+export type BackupPayload = BackupPayloadV1 | BackupPayloadV2;
 
 /** User preferences persisted in storage. */
 export interface Settings {
