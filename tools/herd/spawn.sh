@@ -1,12 +1,42 @@
 #!/usr/bin/env bash
+# usage: spawn.sh T03 [model] [extra prompt line...]
+# Default worker: grok in a git worktree pane, one atomic commit per AGENTS.md
 set -euo pipefail
-# usage: spawn.sh T03 sonnet
-task=$1
-model=$2
+
+task="${1:?task id required, e.g. T03}"
+shift
+model="${1:-composer-2.5-fast}"
+shift || true
+extra="${*:-}"
+
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 name="w-$(echo "$task" | tr 'A-Z' 'a-z')"
-dir="$HOME/projects/sprinkle-$name"
-git -C ~/projects/sprinkle worktree add "$dir" -b "$name" main
-(cd "$dir" && npm ci --silent)
-pane=$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)
-herdr agent start "$name" --kind claude --pane "$pane" -- --model "$model"
-herdr agent prompt "$name" "Do task $task. Read AGENTS.md and the brief in docs/tasks/ whose name starts with $task. Nothing else unless the brief says so."
+dir="${SPRINKLE_WORKTREE_DIR:-$(dirname "$ROOT")}/sprinkle-${name}"
+
+if [[ ! -d "$ROOT/.git" ]]; then
+  echo "Not a git repo: $ROOT" >&2
+  exit 1
+fi
+
+if git -C "$ROOT" show-ref --verify --quiet "refs/heads/$name"; then
+  if [[ ! -d "$dir" ]]; then
+    git -C "$ROOT" worktree add "$dir" "$name"
+  fi
+else
+  git -C "$ROOT" worktree add "$dir" -b "$name" main
+fi
+
+if [[ -f "$dir/package-lock.json" ]]; then
+  (cd "$dir" && npm ci --silent)
+fi
+
+pane="$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)"
+herdr agent start "$name" --kind grok --pane "$pane" -- -m "$model"
+
+prompt="Do task $task. Read AGENTS.md and the brief in docs/tasks/ whose name starts with $task. Nothing else unless the brief says so. One atomic commit: <task id>: <what it does>. Do not push. End with the 6-line STATUS report from AGENTS.md only."
+if [[ -n "$extra" ]]; then
+  prompt="$prompt $extra"
+fi
+herdr agent prompt "$name" "$prompt"
+
+echo "Spawned $name in $dir (pane $pane)"

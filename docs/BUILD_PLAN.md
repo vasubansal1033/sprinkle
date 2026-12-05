@@ -36,11 +36,11 @@ Tasks in the same wave run in parallel and own disjoint files. A wave starts onl
 |---|---|---|---|---|---|
 | 0 | [T00](tasks/T00-scaffold.md) | Scaffold repo, tooling, CI | none | Sonnet | none ✅ |
 | 0 | [T01](tasks/T01-contracts.md) | Shared types, config, pack schemas | T00 | Sonnet | none ✅ |
-| 1 | [T02](tasks/T02-caption-spike.md) | YouTube caption capture + parser (Phase 0 spike) | T01 | Sonnet | **load unpacked, play 5 videos** |
-| 1 | [T03](tasks/T03-engine.md) | Engine + English source adapter + Kannada target adapter | T01 | Sonnet | none |
-| 1 | [T04](tasks/T04-pack-tooling.md) | Pack build and validator scripts | T01 | Sonnet | none |
-| 1 | [T05](tasks/T05-word-data.md) | 150 verified en-kn words | T01 | Opus | **Google API key** (or accept Alar-only) |
-| 1 | [T06](tasks/T06-storage.md) | Storage layer and pack merge | T01 | Sonnet | none |
+| 1 | [T02](tasks/T02-caption-spike.md) | YouTube caption capture + parser (Phase 0 spike) | T01 | Sonnet | **load unpacked, play 5 videos** ✅ |
+| 1 | [T03](tasks/T03-engine.md) | Engine + English source adapter + Kannada target adapter | T01 | Sonnet | none ✅ |
+| 1 | [T04](tasks/T04-pack-tooling.md) | Pack build and validator scripts | T01 | Sonnet | none ✅ |
+| 1 | [T05](tasks/T05-word-data.md) | 150 verified en-kn words | T01 | Opus | Alar-only ✅ |
+| 1 | [T06](tasks/T06-storage.md) | Storage layer and pack merge | T01 | Sonnet | none ✅ |
 | 2 | [T07](tasks/T07-youtube-overlay.md) | YouTube site adapter and overlay | T02, T03, T04, T06 | Sonnet | **manual check on 5 videos** |
 | 2 | [T08](tasks/T08-popup.md) | Popup: first run, settings, stats, quiz, export | T03, T06 | Sonnet | none |
 | 3 | [T09](tasks/T09-release.md) | Integration, README, CONTRIBUTING, release zip | all | Sonnet | **final manual check** |
@@ -69,13 +69,13 @@ In the first pane, start the lead:
 claude --model opus
 ```
 
-Give the lead this prompt:
+Give the lead this prompt (Grok in Herdr):
 
-> You are the lead for this repo. Read docs/BUILD_PLAN.md and AGENTS.md only. Follow the "Lead loop" in BUILD_PLAN.md. Start with wave 0.
+> You are the lead for this repo. Read docs/BUILD_PLAN.md and AGENTS.md only. Follow the "Lead loop" in BUILD_PLAN.md. Spawn workers with `tools/herd/wave-spawn.sh` or `tools/herd/spawn.sh`; never use Grok Execute `sprinkle-build` while Herdr is active.
 
 ## Lead loop
 
-Each Bash call the lead makes starts a fresh shell, so shell functions don't persist between calls. T00 saves `spawn` and `merge` below as `tools/herd/spawn.sh` and `tools/herd/merge.sh`; from wave 1 on, the lead runs `tools/herd/spawn.sh T03 sonnet` and `tools/herd/merge.sh w-t03`. Paths assume the main checkout is `~/projects/sprinkle` and worktrees go next to it.
+Each Bash call the lead makes starts a fresh shell, so shell functions don't persist between calls. Herdr helpers live in `tools/herd/`: `spawn.sh` (one worker + worktree + grok pane), `wave-spawn.sh` (parallel wave), `merge.sh`, `wait-report.sh`. Wave 1 with Alar-only: `SPRINKLE_T05_ALAR_ONLY=1 tools/herd/wave-spawn.sh 1`. Paths assume the main checkout is `~/projects/sprinkle` and worktrees go next to it.
 
 ### Spawn a worker
 
