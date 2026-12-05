@@ -2,40 +2,27 @@ import { enAdapter } from '../../adapters/source/en';
 import { getTargetAdapter } from '../../adapters/target/registry';
 import { CONFIG } from '../../core/config';
 import { chooseSwap } from '../../core/engine/select';
-import {
-  buildFormIndexForPack,
-  ingestWord,
-  type IngestCapture,
-} from '../../core/ingest/ingest';
+import type { IngestCapture } from '../../core/ingest/ingest';
 import { normaliseEnglish } from '../../core/ingest/normalise';
 import { resolveConcept, type EnglishConcepts } from '../../core/ingest/resolve';
 import {
-  countNewToday,
-  recordExposure,
-  recordHover,
-} from '../../core/engine/learning';
-import {
-  createDefaultSightingsStorage,
-  recordSightingsFromCues,
-  type SightingsMap,
-  type SightingsStorage,
-} from '../../core/sightings';
-import { activeEntries } from '../../core/storage/merge';
+  createSprinkleSession,
+  type ConceptsLoader,
+  type PackLoader,
+  type SprinkleSession,
+} from '../../core/session';
 import type { Store } from '../../core/storage/store';
 import type {
   CompiledPack,
   ConceptId,
   Cue,
   PackId,
-  Settings,
   SiteAdapter,
   SourceAdapter,
   StatusReply,
   StatusRequest,
   TargetAdapter,
   Token,
-  UserEntry,
-  Vocab,
   VocabKey,
 } from '../../core/types';
 import {
@@ -44,7 +31,7 @@ import {
 } from './addForm';
 import { renderLines, type OverlayLine } from './overlay';
 
-export type PackLoader = (packId: PackId) => Promise<CompiledPack | null>;
+export type { PackLoader, ConceptsLoader };
 
 const packModules = import.meta.glob<CompiledPack>(
   '../../generated/packs/*.json',
@@ -87,8 +74,6 @@ interface PlannedCue {
   };
 }
 
-export type ConceptsLoader = (sourceLang: string) => Promise<EnglishConcepts>;
-
 export interface SprinkleControllerOptions {
   adapter: SiteAdapter;
   store: Store;
@@ -97,8 +82,7 @@ export interface SprinkleControllerOptions {
   source?: SourceAdapter;
   target?: TargetAdapter;
   now?: () => number;
-  ingestWordFn?: typeof ingestWord;
-  sightingsStorage?: SightingsStorage;
+  session?: SprinkleSession;
   installMessageListener?: (
     handler: (request: unknown, sendResponse: (reply: StatusReply) => void) => boolean,
   ) => () => void;
@@ -121,6 +105,20 @@ function defaultMessageListener(
   return () => chromeRef.runtime.onMessage.removeListener(listener);
 }
 
+function clearSwapState(
+  plans: Map<number, PlannedCue>,
+  state: {
+    lastSwapAt: number;
+    lastRenderKey: string;
+    dismissAddForm: () => void;
+  },
+): void {
+  state.dismissAddForm();
+  plans.clear();
+  state.lastSwapAt = -Infinity;
+  state.lastRenderKey = '';
+}
+
 export function createSprinkleController(options: SprinkleControllerOptions): {
   stop: () => void;
   ready: Promise<void>;
@@ -136,18 +134,9 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     target: targetOverride,
     now = () => Date.now(),
     loadConcepts = defaultConceptsLoader,
-    ingestWordFn = ingestWord,
-    sightingsStorage = createDefaultSightingsStorage(),
     installMessageListener = defaultMessageListener,
   } = options;
 
-  let settings: Settings = { ...CONFIG.DEFAULT_SETTINGS };
-  let vocab: Vocab = {};
-  let basePack: CompiledPack | null = null;
-  let activePack: CompiledPack | null = null;
-  let userEntries: Record<ConceptId, UserEntry> = {};
-  let englishConcepts: EnglishConcepts = {};
-  let formIndex = new Map<string, ConceptId>();
   let addFormHandle: CaptionAddFormHandle | null = null;
   let addFormCueText = '';
 
@@ -163,52 +152,39 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   let lastVideoId: string | null = null;
   let rafId = 0;
   let stopped = false;
-  let sightings: SightingsMap = {};
-
-  const vocabSaver = store.createVocabSaver();
-  let resolveReady!: () => void;
-  const ready = new Promise<void>((resolve) => {
-    resolveReady = resolve;
-  });
 
   function dismissAddForm(): void {
     addFormHandle?.dismiss();
     addFormHandle = null;
   }
 
-  async function reloadPack(): Promise<void> {
-    const overlay = await store.getOverlay(settings.packId);
-    userEntries = await store.getUserEntries(settings.packId);
-    basePack = await loadPack(settings.packId);
-    if (!basePack) {
-      activePack = null;
-      formIndex = new Map();
-      return;
-    }
-    englishConcepts = await loadConcepts(basePack.meta.source);
-    activePack = activeEntries(
-      basePack,
-      overlay,
-      settings.includeUnverified,
-      userEntries,
-    );
-    formIndex = buildFormIndexForPack(basePack, userEntries);
-  }
+  const swapUiState = {
+    get lastSwapAt() {
+      return lastSwapAt;
+    },
+    set lastSwapAt(v: number) {
+      lastSwapAt = v;
+    },
+    get lastRenderKey() {
+      return lastRenderKey;
+    },
+    set lastRenderKey(v: string) {
+      lastRenderKey = v;
+    },
+    dismissAddForm,
+  };
 
-  async function init(): Promise<void> {
-    settings = await store.getSettings();
-    vocab = await store.getVocab();
-    sightings = await sightingsStorage.load();
-    await reloadPack();
-  }
-
-  function resetForUserEntriesChange(): void {
-    dismissAddForm();
-    plans.clear();
-    lastSwapAt = -Infinity;
-    lastRenderKey = '';
-    void reloadPack();
-  }
+  const session =
+    options.session ??
+    createSprinkleSession({
+      store,
+      loadPack,
+      loadConcepts,
+      now,
+      onPackDataChange: () => {
+        clearSwapState(plans, swapUiState);
+      },
+    });
 
   function resetForVideoChange(videoId: string | null): void {
     dismissAddForm();
@@ -227,15 +203,8 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     }
   }
 
-  function resetForSettingsChange(): void {
-    dismissAddForm();
-    plans.clear();
-    lastSwapAt = -Infinity;
-    lastRenderKey = '';
-    void reloadPack();
-  }
-
   function openAddForm(root: HTMLElement, word: string, cueText: string): void {
+    const basePack = session.getBasePack();
     if (!basePack) {
       return;
     }
@@ -245,18 +214,16 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     const resolved = resolveConcept(
       normalised.lemma,
       normalised.candidates,
-      englishConcepts,
+      session.getEnglishConcepts(),
     );
     const videoId = adapter.videoId() ?? '';
+    const settings = session.getSettings();
     addFormHandle = mountCaptionAddForm(root, {
       prefill: { english: normalised.lemma, pos: resolved.pos },
       onDismiss: () => {
         addFormHandle = null;
       },
       onSubmit: async (values) => {
-        if (!basePack) {
-          return { ok: false, errors: ['Pack not loaded'] };
-        }
         const capture: IngestCapture = {
           englishText: values.english,
           roman: values.roman,
@@ -265,13 +232,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
           origin: 'user',
           context: { videoId, cueText: addFormCueText },
         };
-        const result = await ingestWordFn(
-          store,
-          settings.packId,
-          basePack,
-          englishConcepts,
-          capture,
-        );
+        const result = await session.ingestCapture(capture);
         if (!result.ok) {
           return { ok: false, errors: result.errors };
         }
@@ -284,12 +245,12 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     if (!videoId) {
       return false;
     }
-    return settings.pausedVideoIds.includes(videoId);
+    return session.getSettings().pausedVideoIds.includes(videoId);
   }
 
   function isActive(): boolean {
     const id = adapter.videoId();
-    return settings.enabled && id != null && !isPaused(id);
+    return session.getSettings().enabled && id != null && !isPaused(id);
   }
 
   function onCaptions(videoId: string, nextCues: Cue[]): void {
@@ -299,25 +260,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     cues = nextCues;
     cuesVideoId = videoId;
     hasCuesForCurrent = true;
-
-    if (activePack) {
-      const timestamp = now();
-      const nextSightings = recordSightingsFromCues(
-        nextCues,
-        {
-          source,
-          formIndex,
-          activePack,
-          englishConcepts,
-        },
-        sightings,
-        timestamp,
-      );
-      if (nextSightings !== sightings) {
-        sightings = nextSightings;
-        void sightingsStorage.save(sightings);
-      }
-    }
+    session.recordCueSightings(nextCues, source);
   }
 
   function detectSeek(timeMs: number): void {
@@ -341,14 +284,16 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
 
     const tokens = source.tokenize(cue.text);
     const timestamp = now();
+    const settings = session.getSettings();
+    const activePack = session.getActivePack();
+    const vocab = session.getVocab();
     let swap: PlannedCue['swap'];
 
     if (activePack && cue.start - lastSwapAt >= CONFIG.LEVEL_GAP_MS[settings.level]) {
-      const canIntroduce =
-        countNewToday(vocab, settings.packId, timestamp) < settings.newPerDay;
+      const canIntroduce = session.canIntroduceNew(timestamp);
       const choice = chooseSwap(tokens, {
         pack: activePack,
-        index: formIndex,
+        index: session.getFormIndex(),
         vocab,
         packId: settings.packId,
         now: timestamp,
@@ -359,9 +304,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
         const entry = activePack.entries[choice.concept];
         if (entry) {
           const vocabKey = `${settings.packId}:${choice.concept}` as VocabKey;
-          recordExposure(vocab, vocabKey, timestamp);
-          void store.bumpHabit('swap', timestamp);
-          vocabSaver.schedule(vocab);
+          session.recordSwapExposure(vocabKey, timestamp);
           lastSwapAt = cue.start;
           swapsThisVideo += 1;
           const target =
@@ -422,6 +365,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
       return;
     }
 
+    const activePack = session.getActivePack();
     if (!isActive() || !activePack) {
       adapter.hideNativeCaptions(false);
       if (root.childNodes.length > 0) {
@@ -470,8 +414,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
         for (const index of visible) {
           const planned = plans.get(index);
           if (planned?.swap?.index === tokenIndex) {
-            recordHover(vocab, planned.swap.vocabKey);
-            vocabSaver.schedule(vocab);
+            session.recordVocabHover(planned.swap.vocabKey);
             break;
           }
         }
@@ -494,18 +437,6 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     rafId = requestAnimationFrame(frame);
   }
 
-  const unsubSettings = store.onSettingsChanged((next) => {
-    settings = next;
-    resetForSettingsChange();
-  });
-
-  const unsubUserEntries = store.onUserEntriesChanged((packId) => {
-    if (packId !== settings.packId) {
-      return;
-    }
-    resetForUserEntriesChange();
-  });
-
   adapter.onCaptions(onCaptions);
 
   const unsubMessage = installMessageListener((request, sendResponse) => {
@@ -521,8 +452,7 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     return true;
   });
 
-  void init().then(() => {
-    resolveReady();
+  const ready = session.ready.then(() => {
     if (!stopped) {
       rafId = requestAnimationFrame(frame);
     }
@@ -533,11 +463,9 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     stop() {
       stopped = true;
       cancelAnimationFrame(rafId);
-      unsubSettings();
-      unsubUserEntries();
       dismissAddForm();
       unsubMessage();
-      void vocabSaver.flush();
+      session.stop();
       adapter.hideNativeCaptions(false);
     },
     tick,
