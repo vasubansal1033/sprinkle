@@ -18,7 +18,7 @@ if [[ ! -d "$ROOT/.git" ]]; then
   exit 1
 fi
 
-if [[ "$task" == T10 ]]; then
+if [[ "$task" == T10 || "$task" == T17 ]]; then
   dir="$ROOT"
   git -C "$ROOT" checkout main
 else
@@ -44,6 +44,12 @@ case "$task" in
   T14) agent_name="w-t14" ;;
   T15) agent_name="w-t15" ;;
   T16) agent_name="w-t16" ;;
+  T17) agent_name="w-t17" ;;
+  T18) agent_name="w-t18" ;;
+  T19) agent_name="w-t19" ;;
+  T20) agent_name="w-t20" ;;
+  T21) agent_name="w-t21" ;;
+  T22) agent_name="w-t22" ;;
 esac
 pane="$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)"
 herdr agent start "$agent_name" --kind grok --pane "$pane" -- -m "$model"

@@ -67,6 +67,23 @@ Or wait only: `tools/herd/lead-coordinate.sh w-t15 w-t16`
 | D | [T15](tasks/T15-sightings.md) | Suggestions (I2) | T12, T13 | composer-2.5-fast ✅ |
 | D | [T16](tasks/T16-import-contribute.md) | Import + pack patch (I3) | T12, T14 | haiku-medium ✅ |
 
+### Web text ([WEB_TEXT.md](WEB_TEXT.md))
+
+```bash
+tools/herd/wave-web.sh E   # … through H
+tools/herd/lead-finish-wave.sh E
+tools/herd/cleanup-worktrees.sh   # after all merges
+```
+
+| Wave | Task | Title | Depends on | Model |
+|---|---|---|---|---|
+| E | [T17](tasks/T17-web-contracts.md) | Web text types and config | T16 | composer-2.5-fast |
+| F | [T18](tasks/T18-session-extract.md) | Shared `session.ts` | T17 | composer-2.5-fast |
+| F | [T19](tasks/T19-web-planner.md) | extract + planner | T17 | composer-2.5-fast |
+| G | [T20](tasks/T20-web-render.md) | render + tooltip | T19 | composer-2.5-fast |
+| G | [T21](tasks/T21-web-permissions.md) | manifest + popup + background | T17 | composer-2.5-fast |
+| H | [T22](tasks/T22-web-controller.md) | web controller + entrypoint | T18–T21 | composer-2.5-fast |
+
 T00 and T01 run one after the other in the main checkout (they touch shared files). Waves 1 and 2 use one worktree per task.
 
 ## One-time setup (human)
