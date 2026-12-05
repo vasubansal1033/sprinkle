@@ -1,7 +1,14 @@
 import { enAdapter } from '../../adapters/source/en';
 import { getTargetAdapter } from '../../adapters/target/registry';
 import { CONFIG } from '../../core/config';
-import { chooseSwap, buildFormIndex } from '../../core/engine/select';
+import { chooseSwap } from '../../core/engine/select';
+import {
+  buildFormIndexForPack,
+  ingestWord,
+  type IngestCapture,
+} from '../../core/ingest/ingest';
+import { normaliseEnglish } from '../../core/ingest/normalise';
+import { resolveConcept, type EnglishConcepts } from '../../core/ingest/resolve';
 import {
   countNewToday,
   recordExposure,
@@ -21,9 +28,14 @@ import type {
   StatusRequest,
   TargetAdapter,
   Token,
+  UserEntry,
   Vocab,
   VocabKey,
 } from '../../core/types';
+import {
+  mountCaptionAddForm,
+  type CaptionAddFormHandle,
+} from './addForm';
 import { renderLines, type OverlayLine } from './overlay';
 
 export type PackLoader = (packId: PackId) => Promise<CompiledPack | null>;
@@ -42,6 +54,20 @@ export function defaultPackLoader(packId: PackId): Promise<CompiledPack | null> 
   return load();
 }
 
+const conceptModules = import.meta.glob<EnglishConcepts>(
+  '../../packs/*/concepts.json',
+  { import: 'default' },
+);
+
+export function defaultConceptsLoader(sourceLang: string): Promise<EnglishConcepts> {
+  const key = `../../packs/${sourceLang}/concepts.json`;
+  const load = conceptModules[key];
+  if (!load) {
+    return Promise.resolve({});
+  }
+  return load();
+}
+
 const SEEK_JUMP_MS = 1500;
 
 interface PlannedCue {
@@ -55,13 +81,17 @@ interface PlannedCue {
   };
 }
 
+export type ConceptsLoader = (sourceLang: string) => Promise<EnglishConcepts>;
+
 export interface SprinkleControllerOptions {
   adapter: SiteAdapter;
   store: Store;
   loadPack: PackLoader;
+  loadConcepts?: ConceptsLoader;
   source?: SourceAdapter;
   target?: TargetAdapter;
   now?: () => number;
+  ingestWordFn?: typeof ingestWord;
   installMessageListener?: (
     handler: (request: unknown, sendResponse: (reply: StatusReply) => void) => boolean,
   ) => () => void;
@@ -98,6 +128,8 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     source = enAdapter,
     target: targetOverride,
     now = () => Date.now(),
+    loadConcepts = defaultConceptsLoader,
+    ingestWordFn = ingestWord,
     installMessageListener = defaultMessageListener,
   } = options;
 
@@ -105,7 +137,11 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   let vocab: Vocab = {};
   let basePack: CompiledPack | null = null;
   let activePack: CompiledPack | null = null;
+  let userEntries: Record<ConceptId, UserEntry> = {};
+  let englishConcepts: EnglishConcepts = {};
   let formIndex = new Map<string, ConceptId>();
+  let addFormHandle: CaptionAddFormHandle | null = null;
+  let addFormCueText = '';
 
   let cues: Cue[] = [];
   let cuesVideoId: string | null = null;
@@ -126,16 +162,28 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     resolveReady = resolve;
   });
 
+  function dismissAddForm(): void {
+    addFormHandle?.dismiss();
+    addFormHandle = null;
+  }
+
   async function reloadPack(): Promise<void> {
     const overlay = await store.getOverlay(settings.packId);
+    userEntries = await store.getUserEntries(settings.packId);
     basePack = await loadPack(settings.packId);
     if (!basePack) {
       activePack = null;
       formIndex = new Map();
       return;
     }
-    activePack = activeEntries(basePack, overlay, settings.includeUnverified);
-    formIndex = buildFormIndex(activePack);
+    englishConcepts = await loadConcepts(basePack.meta.source);
+    activePack = activeEntries(
+      basePack,
+      overlay,
+      settings.includeUnverified,
+      userEntries,
+    );
+    formIndex = buildFormIndexForPack(basePack, userEntries);
   }
 
   async function init(): Promise<void> {
@@ -144,7 +192,16 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     await reloadPack();
   }
 
+  function resetForUserEntriesChange(): void {
+    dismissAddForm();
+    plans.clear();
+    lastSwapAt = -Infinity;
+    lastRenderKey = '';
+    void reloadPack();
+  }
+
   function resetForVideoChange(videoId: string | null): void {
+    dismissAddForm();
     lastVideoId = videoId;
     plans.clear();
     lastSwapAt = -Infinity;
@@ -161,10 +218,56 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   }
 
   function resetForSettingsChange(): void {
+    dismissAddForm();
     plans.clear();
     lastSwapAt = -Infinity;
     lastRenderKey = '';
     void reloadPack();
+  }
+
+  function openAddForm(root: HTMLElement, word: string, cueText: string): void {
+    if (!basePack) {
+      return;
+    }
+    dismissAddForm();
+    addFormCueText = cueText;
+    const normalised = normaliseEnglish(word, source);
+    const resolved = resolveConcept(
+      normalised.lemma,
+      normalised.candidates,
+      englishConcepts,
+    );
+    const videoId = adapter.videoId() ?? '';
+    addFormHandle = mountCaptionAddForm(root, {
+      prefill: { english: normalised.lemma, pos: resolved.pos },
+      onDismiss: () => {
+        addFormHandle = null;
+      },
+      onSubmit: async (values) => {
+        if (!basePack) {
+          return { ok: false, errors: ['Pack not loaded'] };
+        }
+        const capture: IngestCapture = {
+          englishText: values.english,
+          roman: values.roman,
+          native: values.native.trim() || undefined,
+          pos: values.pos,
+          origin: 'user',
+          context: { videoId, cueText: addFormCueText },
+        };
+        const result = await ingestWordFn(
+          store,
+          settings.packId,
+          basePack,
+          englishConcepts,
+          capture,
+        );
+        if (!result.ok) {
+          return { ok: false, errors: result.errors };
+        }
+        return { ok: true };
+      },
+    });
   }
 
   function isPaused(videoId: string | null): boolean {
@@ -251,8 +354,16 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   }
 
   function plannedToOverlayLine(planned: PlannedCue): OverlayLine {
+    const swapIndex = planned.swap?.index;
+    const addableIndices: number[] = [];
+    planned.tokens.forEach((token, index) => {
+      if (token.isWord && index !== swapIndex) {
+        addableIndices.push(index);
+      }
+    });
     return {
       tokens: planned.tokens.map((t) => t.text),
+      addableIndices,
       swap: planned.swap
         ? {
             index: planned.swap.index,
@@ -314,11 +425,13 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
     lastRenderKey = renderKey;
 
     const lines: OverlayLine[] = [];
+    const visibleCueTexts: string[] = [];
     for (const index of visible) {
       const cue = cues[index];
       if (!cue) {
         continue;
       }
+      visibleCueTexts.push(cue.text);
       const planned = planCue(index, cue);
       lines.push(plannedToOverlayLine(planned));
     }
@@ -333,6 +446,10 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
             break;
           }
         }
+      },
+      onAddWord: (lineIndex, _tokenIndex, word) => {
+        const cueText = visibleCueTexts[lineIndex] ?? word;
+        openAddForm(root, word, cueText);
       },
     });
   }
@@ -351,6 +468,13 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
   const unsubSettings = store.onSettingsChanged((next) => {
     settings = next;
     resetForSettingsChange();
+  });
+
+  const unsubUserEntries = store.onUserEntriesChanged((packId) => {
+    if (packId !== settings.packId) {
+      return;
+    }
+    resetForUserEntriesChange();
   });
 
   adapter.onCaptions(onCaptions);
@@ -381,6 +505,8 @@ export function createSprinkleController(options: SprinkleControllerOptions): {
       stopped = true;
       cancelAnimationFrame(rafId);
       unsubSettings();
+      unsubUserEntries();
+      dismissAddForm();
       unsubMessage();
       void vocabSaver.flush();
       adapter.hideNativeCaptions(false);
