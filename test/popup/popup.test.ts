@@ -62,13 +62,15 @@ const defaultSettings: Settings = { ...CONFIG.DEFAULT_SETTINGS, onboarded: true 
 
 describe('popup status messages', () => {
   test('no content script', () => {
-    expect(formatStatusMessage('no-tab')).toBe('Open a YouTube video');
+    expect(formatStatusMessage('no-tab')).toBe(
+      'Open a YouTube watch page to start sprinkling.',
+    );
   });
 
   test('capture statuses', () => {
     expect(
       statusMessageForCapture('captured', 4),
-    ).toBe('Captions captured ✓ · 4 words this video');
+    ).toBe('Captions captured · 4 words this video');
     expect(statusMessageForCapture('no-track', 0)).toBe(
       'No English captions on this video',
     );
@@ -81,7 +83,7 @@ describe('popup status messages', () => {
       captureStatus: 'captured',
       swapsThisVideo: 1,
     };
-    expect(formatStatusMessage(reply)).toBe('Captions captured ✓ · 1 word this video');
+    expect(formatStatusMessage(reply)).toBe('Captions captured · 1 word this video');
   });
 });
 
@@ -99,8 +101,8 @@ describe('onboarding gate', () => {
       downloadBackup: () => {},
       now: () => 1_000_000,
     });
-    expect(root.textContent).toContain('Welcome to Sprinkle');
-    expect(root.textContent).toContain('Start');
+    expect(root.textContent).toContain('Welcome');
+    expect(root.textContent).toContain('Start learning');
   });
 
   test('renderOnboarding calls onStart', async () => {
@@ -164,7 +166,9 @@ describe('quiz flow', () => {
       onCancel: () => {},
     });
 
-    const show = root.querySelector('button') as HTMLButtonElement;
+    const show = [...root.querySelectorAll('button')].find(
+      (b) => b.textContent === 'Show English',
+    ) as HTMLButtonElement;
     show.click();
     const knew = [...root.querySelectorAll('button')].find((b) => b.textContent === 'Knew it');
     knew?.click();
@@ -193,7 +197,9 @@ describe('settings writes', () => {
     const perDay = root.querySelector('input[type="number"]') as HTMLInputElement;
     perDay.value = '12';
 
-    const save = [...root.querySelectorAll('button')].find((b) => b.textContent === 'Save');
+    const save = [...root.querySelectorAll('button')].find(
+      (b) => b.textContent === 'Save changes',
+    );
     save?.click();
     await Promise.resolve();
 

@@ -1,4 +1,5 @@
 import type { Level, PackId, PackMeta, Settings } from '../../../core/types';
+import { appendBrandHeader, appendSectionTitle, mountScreen } from './chrome';
 
 export interface SettingsDeps {
   settings: Settings;
@@ -12,15 +13,15 @@ export interface SettingsDeps {
 const LEVELS: { id: Level; label: string; hint: string }[] = [
   { id: 'light', label: 'Light', hint: '~3 swaps per minute' },
   { id: 'medium', label: 'Medium', hint: '~7 swaps per minute' },
-  { id: 'heavy', label: 'Heavy', hint: 'as often as captions allow' },
+  { id: 'heavy', label: 'Heavy', hint: 'As often as captions allow' },
 ];
 
 export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
-  root.replaceChildren();
+  const screen = mountScreen(root);
+  appendBrandHeader(screen, 'Settings', 'Learning pace and data.');
 
-  const title = document.createElement('h1');
-  title.textContent = 'Settings';
-  root.appendChild(title);
+  const general = document.createElement('div');
+  general.className = 'settings-block';
 
   const enabledRow = document.createElement('div');
   enabledRow.className = 'toggle-row';
@@ -31,11 +32,13 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   enabledInput.checked = deps.settings.enabled;
   enabledRow.appendChild(enabledLabel);
   enabledRow.appendChild(enabledInput);
-  root.appendChild(enabledRow);
+  general.appendChild(enabledRow);
 
   const packField = document.createElement('div');
   packField.className = 'field';
-  packField.appendChild(Object.assign(document.createElement('label'), { textContent: 'Pack' }));
+  const packLabel = document.createElement('label');
+  packLabel.textContent = 'Pack';
+  packField.appendChild(packLabel);
   const packSelect = document.createElement('select');
   for (const pack of deps.packs) {
     const opt = document.createElement('option');
@@ -45,19 +48,19 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
     packSelect.appendChild(opt);
   }
   packField.appendChild(packSelect);
-  root.appendChild(packField);
+  general.appendChild(packField);
+  screen.appendChild(general);
 
+  appendSectionTitle(screen, 'Density');
   const levelField = document.createElement('div');
   levelField.className = 'field';
-  const levelTitle = document.createElement('label');
-  levelTitle.textContent = 'Density';
-  levelField.appendChild(levelTitle);
+  const densityList = document.createElement('div');
+  densityList.className = 'density-list';
 
   let level = deps.settings.level;
   for (const option of LEVELS) {
-    const row = document.createElement('div');
-    row.className = 'level-option';
-    const label = document.createElement('label');
+    const card = document.createElement('label');
+    card.className = 'density-card';
     const input = document.createElement('input');
     input.type = 'radio';
     input.name = 'settings-level';
@@ -68,21 +71,26 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
         level = option.id;
       }
     });
-    label.appendChild(input);
-    label.appendChild(document.createTextNode(` ${option.label} `));
-    const hint = document.createElement('span');
+    const title = document.createElement('div');
+    title.className = 'density-card-title';
+    title.textContent = option.label;
+    const hint = document.createElement('div');
     hint.className = 'muted';
-    hint.textContent = `(${option.hint})`;
-    label.appendChild(hint);
-    row.appendChild(label);
-    levelField.appendChild(row);
+    hint.textContent = option.hint;
+    card.append(input, title, hint);
+    densityList.appendChild(card);
   }
-  root.appendChild(levelField);
+  levelField.appendChild(densityList);
+  screen.appendChild(levelField);
+
+  appendSectionTitle(screen, 'Limits');
+  const limits = document.createElement('div');
+  limits.className = 'settings-block';
 
   const perDayField = document.createElement('div');
   perDayField.className = 'field';
   const perDayLabel = document.createElement('label');
-  perDayLabel.textContent = 'New words per day';
+  perDayLabel.textContent = 'New words per day (1–50)';
   perDayField.appendChild(perDayLabel);
   const perDayInput = document.createElement('input');
   perDayInput.type = 'number';
@@ -90,7 +98,7 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   perDayInput.max = '50';
   perDayInput.value = String(deps.settings.newPerDay);
   perDayField.appendChild(perDayInput);
-  root.appendChild(perDayField);
+  limits.appendChild(perDayField);
 
   const unverifiedRow = document.createElement('div');
   unverifiedRow.className = 'toggle-row';
@@ -101,7 +109,12 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   unverifiedInput.checked = deps.settings.includeUnverified;
   unverifiedRow.appendChild(unverifiedLabel);
   unverifiedRow.appendChild(unverifiedInput);
-  root.appendChild(unverifiedRow);
+  limits.appendChild(unverifiedRow);
+  screen.appendChild(limits);
+
+  appendSectionTitle(screen, 'Backup');
+  const backup = document.createElement('div');
+  backup.className = 'settings-block';
 
   const exportBtn = document.createElement('button');
   exportBtn.type = 'button';
@@ -110,7 +123,7 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   exportBtn.addEventListener('click', () => {
     void deps.onExport();
   });
-  root.appendChild(exportBtn);
+  backup.appendChild(exportBtn);
 
   const importField = document.createElement('div');
   importField.className = 'field';
@@ -125,7 +138,8 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   importError.className = 'error';
   importError.hidden = true;
   importField.appendChild(importError);
-  root.appendChild(importField);
+  backup.appendChild(importField);
+  screen.appendChild(backup);
 
   importInput.addEventListener('change', () => {
     const file = importInput.files?.[0];
@@ -142,7 +156,7 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
   const saveBtn = document.createElement('button');
   saveBtn.type = 'button';
   saveBtn.className = 'primary';
-  saveBtn.textContent = 'Save';
+  saveBtn.textContent = 'Save changes';
   saveBtn.addEventListener('click', () => {
     const newPerDay = Math.min(50, Math.max(1, Number(perDayInput.value) || 1));
     void deps.onSave({
@@ -153,11 +167,12 @@ export function renderSettings(root: HTMLElement, deps: SettingsDeps): void {
       includeUnverified: unverifiedInput.checked,
     });
   });
-  root.appendChild(saveBtn);
+  screen.appendChild(saveBtn);
 
   const backBtn = document.createElement('button');
   backBtn.type = 'button';
+  backBtn.className = 'ghost';
   backBtn.textContent = 'Back';
   backBtn.addEventListener('click', deps.onBack);
-  root.appendChild(backBtn);
+  screen.appendChild(backBtn);
 }

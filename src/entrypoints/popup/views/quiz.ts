@@ -1,6 +1,7 @@
 import { knAdapter } from '../../../adapters/target/kn';
 import { gradeQuiz } from '../../../core/engine/learning';
 import type { CompiledPack, Vocab, VocabKey } from '../../../core/types';
+import { appendBrandHeader, mountScreen } from './chrome';
 
 export interface QuizDeps {
   pack: CompiledPack;
@@ -14,20 +15,26 @@ export interface QuizDeps {
 export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
   let index = 0;
   const vocab = { ...deps.vocab };
+  const screen = mountScreen(root);
+  appendBrandHeader(screen, 'Quiz', 'Reveal, then grade yourself.');
 
-  const title = document.createElement('h1');
-  title.textContent = 'Quiz';
-
-  const card = document.createElement('div');
-  card.className = 'quiz-card';
+  const progressTrack = document.createElement('div');
+  progressTrack.className = 'progress-track';
+  const progressFill = document.createElement('div');
+  progressFill.className = 'progress-fill';
+  progressTrack.appendChild(progressFill);
 
   const progress = document.createElement('p');
   progress.className = 'muted';
+
+  const card = document.createElement('div');
+  card.className = 'quiz-card';
 
   const wordEl = document.createElement('div');
   wordEl.className = 'quiz-word';
 
   const englishEl = document.createElement('p');
+  englishEl.className = 'quiz-english';
   englishEl.hidden = true;
 
   const actions = document.createElement('div');
@@ -35,10 +42,12 @@ export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
 
   const showBtn = document.createElement('button');
   showBtn.type = 'button';
-  showBtn.textContent = 'Show';
+  showBtn.className = 'primary';
+  showBtn.textContent = 'Show English';
 
   const knewBtn = document.createElement('button');
   knewBtn.type = 'button';
+  knewBtn.className = 'primary';
   knewBtn.textContent = 'Knew it';
   knewBtn.hidden = true;
 
@@ -53,16 +62,23 @@ export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
 
   const back = document.createElement('button');
   back.type = 'button';
+  back.className = 'ghost';
   back.textContent = 'Back';
   back.addEventListener('click', deps.onCancel);
 
-  root.replaceChildren(title, progress, card, actions, back);
+  screen.append(progressTrack, progress, card, actions, back);
   card.appendChild(wordEl);
   card.appendChild(englishEl);
 
   function conceptFromKey(key: VocabKey): string {
     const colon = key.indexOf(':');
     return colon >= 0 ? key.slice(colon + 1) : key;
+  }
+
+  function updateProgress(): void {
+    const pct = (index / deps.queue.length) * 100;
+    progressFill.style.width = `${pct}%`;
+    progress.textContent = `Card ${index + 1} of ${deps.queue.length}`;
   }
 
   function renderCard(): void {
@@ -72,7 +88,7 @@ export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
     }
     const conceptId = conceptFromKey(key);
     const entry = deps.pack.entries[conceptId];
-    progress.textContent = `Card ${index + 1} of ${deps.queue.length}`;
+    updateProgress();
     englishEl.hidden = true;
     showBtn.hidden = false;
     knewBtn.hidden = true;
@@ -96,6 +112,7 @@ export function renderQuiz(root: HTMLElement, deps: QuizDeps): void {
     }
     index += 1;
     if (index >= deps.queue.length) {
+      progressFill.style.width = '100%';
       await deps.onFinish();
       return;
     }

@@ -14,6 +14,8 @@ Sprinkle is a Chrome extension that helps you pick up a new language while you w
 
 Reload the extension after each update. Open a YouTube **watch** page, turn captions on if needed, and click the Sprinkle icon for status and settings.
 
+**No Kannada swaps but captions look different?** Open **Settings** and ensure **Include unverified words** is on (the current en-kn pack is single-source). Finish onboarding with **Start learning** if you have not already.
+
 ## Build from source
 
 ```bash

@@ -1,4 +1,5 @@
 import type { Level, PackId, PackMeta } from '../../../core/types';
+import { appendBrandHeader, mountScreen } from './chrome';
 
 export interface OnboardingDeps {
   packs: PackMeta[];
@@ -10,20 +11,16 @@ export interface OnboardingDeps {
 const LEVELS: { id: Level; label: string; hint: string }[] = [
   { id: 'light', label: 'Light', hint: '~3 swaps per minute' },
   { id: 'medium', label: 'Medium', hint: '~7 swaps per minute' },
-  { id: 'heavy', label: 'Heavy', hint: 'as often as captions allow' },
+  { id: 'heavy', label: 'Heavy', hint: 'As often as captions allow' },
 ];
 
 export function renderOnboarding(root: HTMLElement, deps: OnboardingDeps): void {
-  root.replaceChildren();
-
-  const title = document.createElement('h1');
-  title.textContent = 'Welcome to Sprinkle';
-  root.appendChild(title);
-
-  const intro = document.createElement('p');
-  intro.className = 'muted';
-  intro.textContent = 'Pick a language pack and how often words should appear in captions.';
-  root.appendChild(intro);
+  const screen = mountScreen(root);
+  appendBrandHeader(
+    screen,
+    'Welcome',
+    'Pick a pack and how often words appear in captions.',
+  );
 
   const packField = document.createElement('div');
   packField.className = 'field';
@@ -40,7 +37,7 @@ export function renderOnboarding(root: HTMLElement, deps: OnboardingDeps): void 
     packSelect.appendChild(opt);
   }
   packField.appendChild(packSelect);
-  root.appendChild(packField);
+  screen.appendChild(packField);
 
   const levelField = document.createElement('div');
   levelField.className = 'field';
@@ -48,12 +45,14 @@ export function renderOnboarding(root: HTMLElement, deps: OnboardingDeps): void 
   levelLabel.textContent = 'Density';
   levelField.appendChild(levelLabel);
 
+  const densityList = document.createElement('div');
+  densityList.className = 'density-list';
+
   let level = deps.selectedLevel;
   for (const option of LEVELS) {
-    const row = document.createElement('div');
-    row.className = 'level-option';
+    const card = document.createElement('label');
+    card.className = 'density-card';
 
-    const label = document.createElement('label');
     const input = document.createElement('input');
     input.type = 'radio';
     input.name = 'level';
@@ -64,24 +63,30 @@ export function renderOnboarding(root: HTMLElement, deps: OnboardingDeps): void 
         level = option.id;
       }
     });
-    label.appendChild(input);
-    label.appendChild(document.createTextNode(` ${option.label} `));
-    const hint = document.createElement('span');
+
+    const title = document.createElement('div');
+    title.className = 'density-card-title';
+    title.textContent = option.label;
+
+    const hint = document.createElement('div');
     hint.className = 'muted';
-    hint.textContent = `(${option.hint})`;
-    label.appendChild(hint);
-    row.appendChild(label);
-    levelField.appendChild(row);
+    hint.textContent = option.hint;
+
+    card.appendChild(input);
+    card.appendChild(title);
+    card.appendChild(hint);
+    densityList.appendChild(card);
   }
-  root.appendChild(levelField);
+  levelField.appendChild(densityList);
+  screen.appendChild(levelField);
 
   const start = document.createElement('button');
   start.type = 'button';
   start.className = 'primary';
-  start.textContent = 'Start';
+  start.textContent = 'Start learning';
   start.addEventListener('click', () => {
     const packId = packSelect.value as PackId;
     void deps.onStart(packId, level);
   });
-  root.appendChild(start);
+  screen.appendChild(start);
 }
