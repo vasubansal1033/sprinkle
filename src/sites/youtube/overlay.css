@@ -1,0 +1,64 @@
+.sprinkle-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 70;
+  padding: 0 8%;
+  box-sizing: border-box;
+}
+
+#movie_player.ytp-autohide .sprinkle-overlay {
+  bottom: 12px;
+}
+
+.sprinkle-line {
+  pointer-events: auto;
+  max-width: 90%;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: rgba(8, 8, 8, 0.75);
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.35;
+  text-align: center;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.9);
+}
+
+.sprinkle-word {
+  position: relative;
+  font-weight: 700;
+  color: #f5d565;
+  cursor: default;
+}
+
+.sprinkle-tip {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  display: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: #1a1a1a;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sprinkle-word:hover .sprinkle-tip {
+  display: block;
+}
+
+#movie_player.sprinkle-active .ytp-caption-window-container {
+  display: none !important;
+}
