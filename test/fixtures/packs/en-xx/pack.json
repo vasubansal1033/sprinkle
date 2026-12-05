@@ -1,0 +1,12 @@
+{
+  "id": "en-xx",
+  "name": "English to Test",
+  "source": "en",
+  "target": "xx",
+  "version": "0.0.1",
+  "schemaVersion": 1,
+  "license": "CC-BY-4.0",
+  "romanization": "test",
+  "sourceAdapter": "english",
+  "targetAdapter": "example"
+}

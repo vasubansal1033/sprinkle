@@ -1,0 +1,8 @@
+{
+  "water.n": {
+    "roman": "neeru",
+    "native": "x",
+    "confidence": "verified-2-sources",
+    "sources": ["https://example.com/a", "https://example.com/b"]
+  }
+}
