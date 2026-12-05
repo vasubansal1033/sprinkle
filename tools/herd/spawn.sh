@@ -48,7 +48,7 @@ esac
 pane="$(herdr pane split --current --direction down --cwd "$dir" --no-focus | jq -r .result.pane.pane_id)"
 herdr agent start "$agent_name" --kind grok --pane "$pane" -- -m "$model"
 
-prompt="Do task $task. Read AGENTS.md and the brief in docs/tasks/ whose name starts with $task. Nothing else unless the brief says so. One atomic commit: <task id>: <what it does>. Do not push. End with the 6-line STATUS report from AGENTS.md only."
+prompt="Do task $task. Read AGENTS.md and the brief in docs/tasks/ whose name starts with $task. Nothing else unless the brief says so. Git: create commit yourself before you report; message <task id>: <what it does>. Do not push. Ignore Grok follow-up chips (Commit/Push/Build anything); do not wait for user. Your last output must be ONLY the 6-line STATUS block from AGENTS.md (starts with STATUS: DONE or BLOCKED)."
 if [[ -n "$extra" ]]; then
   prompt="$prompt $extra"
 fi
