@@ -1,0 +1,12 @@
+{
+  "id": "bad-schema",
+  "name": "Bad",
+  "source": "en",
+  "target": "xx",
+  "version": "0",
+  "schemaVersion": 1,
+  "license": "test",
+  "romanization": "test",
+  "sourceAdapter": "english",
+  "targetAdapter": "example"
+}

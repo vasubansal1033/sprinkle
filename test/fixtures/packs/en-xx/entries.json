@@ -1,0 +1,16 @@
+{
+  "water.n": {
+    "roman": "neeru",
+    "native": "water-xx",
+    "confidence": "machine",
+    "sources": ["https://example.com/a"]
+  },
+  "bank.n.river": {
+    "roman": "male",
+    "native": "bank-xx",
+    "confidence": "single-source",
+    "sources": ["https://example.com/b"],
+    "collidesWithEnglish": true,
+    "pronHint": "MAH-lay"
+  }
+}
