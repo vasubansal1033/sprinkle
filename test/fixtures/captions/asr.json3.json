@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "tStartMs": 1000,
+      "dDurationMs": 500,
+      "segs": [{ "utf8": "hello", "tOffsetMs": 0 }]
+    },
+    {
+      "tStartMs": 1500,
+      "dDurationMs": 400,
+      "segs": [{ "utf8": "world", "tOffsetMs": 0 }]
+    },
+    {
+      "tStartMs": 2000,
+      "dDurationMs": 100,
+      "aAppend": 1,
+      "segs": [{ "utf8": "\n" }]
+    },
+    {
+      "tStartMs": 2100,
+      "dDurationMs": 600,
+      "segs": [{ "utf8": "again" }]
+    }
+  ]
+}

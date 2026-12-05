@@ -1,0 +1,19 @@
+{
+  "events": [
+    {
+      "tStartMs": 0,
+      "dDurationMs": 2400,
+      "segs": [{ "utf8": "Hello, " }, { "utf8": "world." }]
+    },
+    {
+      "tStartMs": 2500,
+      "dDurationMs": 3200,
+      "segs": [{ "utf8": "How  are   you?" }]
+    },
+    {
+      "tStartMs": 6000,
+      "dDurationMs": 1800,
+      "segs": [{ "utf8": "  Fine.  " }]
+    }
+  ]
+}
