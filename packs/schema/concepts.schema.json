@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "pattern": "^[a-z]+\\.(n|adj|adv)(\\.[a-z]+)?$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "forms": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z]+$"
+        },
+        "minItems": 1
+      },
+      "pos": {
+        "enum": ["n", "adj", "adv"]
+      },
+      "needsDet": {
+        "type": "boolean"
+      }
+    },
+    "required": ["forms", "pos"],
+    "additionalProperties": false
+  }
+}

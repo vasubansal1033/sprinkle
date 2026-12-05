@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "pattern": "^[a-z]+\\.(n|adj|adv)(\\.[a-z]+)?$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "roman": {
+        "type": "string",
+        "pattern": "^[a-z·]+$"
+      },
+      "native": { "type": "string" },
+      "confidence": {
+        "enum": ["verified-2-sources", "single-source", "machine"]
+      },
+      "sources": {
+        "type": "array",
+        "items": { "type": "string" },
+        "minItems": 1
+      },
+      "collidesWithEnglish": { "type": "boolean" },
+      "pronHint": { "type": "string" },
+      "disabled": { "type": "boolean" }
+    },
+    "required": ["roman", "native", "confidence", "sources"],
+    "additionalProperties": false
+  }
+}
