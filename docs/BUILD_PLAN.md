@@ -77,7 +77,7 @@ tools/herd/cleanup-worktrees.sh   # after all merges
 
 | Wave | Task | Title | Depends on | Model |
 |---|---|---|---|---|
-| E | [T17](tasks/T17-web-contracts.md) | Web text types and config | T16 | composer-2.5-fast |
+| E | [T17](tasks/T17-web-contracts.md) | Web text types and config | T16 | composer-2.5-fast ✅ |
 | F | [T18](tasks/T18-session-extract.md) | Shared `session.ts` | T17 | composer-2.5-fast |
 | F | [T19](tasks/T19-web-planner.md) | extract + planner | T17 | composer-2.5-fast |
 | G | [T20](tasks/T20-web-render.md) | render + tooltip | T19 | composer-2.5-fast |
