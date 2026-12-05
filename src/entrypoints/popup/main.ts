@@ -15,8 +15,9 @@ import { renderHome } from './views/home';
 import { renderOnboarding } from './views/onboarding';
 import { renderQuiz } from './views/quiz';
 import { renderSettings } from './views/settings';
+import { renderWords } from './views/words';
 
-export type PopupView = 'onboarding' | 'home' | 'quiz' | 'settings';
+export type PopupView = 'onboarding' | 'home' | 'quiz' | 'settings' | 'words';
 
 export interface PopupRuntime {
   loadPackIndex: () => Promise<PackMeta[]>;
@@ -141,6 +142,33 @@ export async function runPopup(
       return;
     }
 
+    if (view === 'words') {
+      const userEntries = await store.getUserEntries(settings.packId);
+      renderWords(root, {
+        packId: settings.packId,
+        entries: userEntries,
+        onSave: async (conceptId, entry) => {
+          await store.setUserEntry(settings.packId, conceptId, entry);
+          await paint();
+        },
+        onToggleDisabled: async (conceptId, disabled) => {
+          const current = await store.getUserEntries(settings.packId);
+          const entry = current[conceptId];
+          if (!entry) {
+            return;
+          }
+          await store.setUserEntry(settings.packId, conceptId, { ...entry, disabled });
+          await paint();
+        },
+        onDelete: async (conceptId) => {
+          await store.removeUserEntry(settings.packId, conceptId);
+          await paint();
+        },
+        onBack: () => navigate('home'),
+      });
+      return;
+    }
+
     if (view === 'settings') {
       renderSettings(root, {
         settings,
@@ -209,6 +237,7 @@ export async function runPopup(
         settings = await store.getSettings();
       },
       onOpenQuiz: () => navigate('quiz'),
+      onOpenWords: () => navigate('words'),
       onOpenSettings: () => navigate('settings'),
     });
   }
