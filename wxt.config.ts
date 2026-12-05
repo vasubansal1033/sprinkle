@@ -5,7 +5,7 @@ export default defineConfig({
   manifest: {
     name: 'Sprinkle',
     description: 'Learn a language passively from YouTube captions.',
-    permissions: ['storage'],
+    permissions: ['storage', 'activeTab'],
     host_permissions: ['https://www.youtube.com/*'],
   },
 });

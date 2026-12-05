@@ -15,7 +15,7 @@ export const CONFIG = {
     packId: 'en-kn',
     level: 'medium',
     newPerDay: 10,
-    includeUnverified: false,
+    includeUnverified: true,
     pausedVideoIds: [],
     onboarded: false,
   } satisfies Settings,
